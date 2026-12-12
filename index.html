@@ -749,7 +749,7 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('[data-b]');if(b){const k=b.dataset.b,v=b.dataset.v;
   if(k=='type'&&S.type!=v){S.type=v;$('#bk').innerHTML=bookingHTML(L);mountCal()}}
 });
-const WEB3FORMS_KEY='';
+const WEB3FORMS_KEY='0dd1c494-7f05-4e2c-8d76-2d94422218f0';
 document.addEventListener('submit',e=>{e.preventDefault();const f=e.target;
  if(f.id=='cf'){const v=id=>f.querySelector('#'+id).value;const subj='NuForged: '+v('k3');
   const ok=()=>{const d=document.createElement('div');d.className='done';d.setAttribute('role','status');d.textContent=f.dataset.ok;f.replaceWith(d)};
