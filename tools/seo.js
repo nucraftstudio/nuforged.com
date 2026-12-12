@@ -13,6 +13,11 @@ hu:{
  impresszum:['Impresszum | NuForged','A NuForged weboldal üzemeltetőjének és tárhelyszolgáltatójának adatai.',1],
  privacy:['Adatkezelési tájékoztató | NuForged','Hogyan kezeli a NuForged a személyes adataidat: foglalás, űrlapok, hírlevél, Google Analytics és a jogaid.',1],
  cookie:['Süti tájékoztató | NuForged','Milyen sütiket használ a NuForged weboldal, és hogyan módosíthatod a beállításaidat.',1],
+ 'post-mikor-lesz-jobb':['Szakítás után mikor lesz jobb? Idővonal hétről hétre | NuForged','Mikor lesz jobb szakítás után? Az első héttől a harmadik hónapig: mire számíts, mi lassít, mi gyorsít, és mikor kérj segítséget.'],
+ 'post-mennyi-ido':['Szakítás feldolgozása: mennyi idő, és mitől függ? | NuForged','Mennyi idő feldolgozni egy szakítást? Hét tényező, amitől függ, jelek, hogy haladsz, és mikor érdemes szakemberhez fordulni.'],
+ 'post-valas-utan':['Válás után férfiként: hogyan kezdd újra | NuForged','Válás után férfiként: stabilitás, jogi ügyek, apaság, barátságok és újrakezdés. Gyakorlati lépések az első hónapokra.'],
+ 'post-van-meg-esely':['Szakítás után van még esély? Mikor érdemes, mikor nem | NuForged','Van még esély szakítás után? Őszinte szempontok: mikor lehet értelme újrapróbálni, mikor nem, és mit tegyél addig is.'],
+ 'post-sztoikus-idezetek':['Sztoikus idézetek szakítás után – Seneca, Epiktétosz, Marcus | NuForged','Tíz sztoikus idézet Senecától, Epiktétosztól és Marcus Aureliustól forrással, és hogyan használd őket a szakítás utáni napokon.'],
  'post-fajdalom':['Hogyan dolgozzam fel a szakítást? A fájdalmat érdemes megélni','Miért nem működik, ha elfojtod a szakítás fájdalmát, és hogyan menj végig rajta úgy, hogy közben ne ess szét. Gyakorlati lépések férfiaknak.'],
  'post-sztoicizmus':['A sztoicizmus alapjai: 4 erény és 3 napi gyakorlat | NuForged','A sztoicizmus lényege kezdőknek: a négy sztoikus erény és három egyszerű napi gyakorlat, ami szakítás után is kapaszkodót ad.'],
  'post-no-contact':['No contact szabály szakítás után: miért magadat véded | NuForged','A no contact nem trükk, hogy visszaszerezd az exed, hanem egy határ, amit magadért húzol meg. Miért nehéz, és hogyan tartsd be.']},
@@ -29,10 +34,15 @@ en:{
  impresszum:['Legal notice | NuForged','Details of the NuForged website operator and hosting provider.',1],
  privacy:['Privacy policy | NuForged','How NuForged handles your personal data: booking, forms, newsletter, Google Analytics and your rights.',1],
  cookie:['Cookie policy | NuForged','Which cookies the NuForged website uses and how to change your settings.',1],
+ 'post-mikor-lesz-jobb':['When does it get better after a breakup? Week by week | NuForged','When does it get better after a breakup? From week one to month three: what to expect, what slows it, what speeds it up.'],
+ 'post-mennyi-ido':['How long does it take to get over a breakup? | NuForged','How long it takes to get over a breakup, the seven factors it depends on, and signs you are moving forward.'],
+ 'post-valas-utan':['Starting over as a man after divorce | NuForged','Starting over after divorce as a man: stability, legal matters, fatherhood, friendships. Practical steps for the first months.'],
+ 'post-van-meg-esely':['Is there still a chance after a breakup? | NuForged','Is there still a chance after a breakup? Honest criteria for when trying again makes sense, when it doesn’t, and what to do meanwhile.'],
+ 'post-sztoikus-idezetek':['Stoic quotes for after a breakup | NuForged','Ten Stoic quotes from Seneca, Epictetus and Marcus Aurelius with sources, and how to use them in the days after a breakup.'],
  'post-fajdalom':['How to get over a breakup: feel the pain, don’t bury it | NuForged','Why burying the pain of a breakup doesn’t work, and how to go through it without falling apart. Practical steps for men.'],
  'post-sztoicizmus':['Stoicism basics: 4 virtues and 3 daily practices | NuForged','Stoicism for beginners: the four Stoic virtues and three simple daily practices that help after a breakup.'],
  'post-no-contact':['The no contact rule after a breakup | NuForged','No contact is not a trick to win your ex back. It’s a boundary you set for yourself. Why it’s hard and how to keep it.']}};
-const DATES={'post-fajdalom':'2026-12-09','post-sztoicizmus':'2026-12-09','post-no-contact':'2026-12-09'};
+const DATES={'post-mikor-lesz-jobb':'2026-12-12','post-mennyi-ido':'2026-12-12','post-valas-utan':'2026-12-12','post-van-meg-esely':'2026-12-12','post-sztoikus-idezetek':'2026-12-12','post-fajdalom':'2026-12-09','post-sztoicizmus':'2026-12-09','post-no-contact':'2026-12-09'};
 exports.meta=(r,info)=>{const v=T[r.l][r.page];if(!v)throw new Error('no SEO text for '+r.l+' '+r.page);return{title:v[0],desc:v[1],noindex:false,lowprio:!!v[2],lastmod:DATES[r.page]}};
 
 exports.ld=(r,info,m,url)=>{const B='https://nuforged.com';const ORG=B+'/#nuforged',PER=B+'/#buza-tamas';const hu=r.l=='hu';
