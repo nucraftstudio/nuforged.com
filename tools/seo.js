@@ -13,6 +13,10 @@ hu:{
  impresszum:['Impresszum | NuForged','A NuForged weboldal üzemeltetőjének és tárhelyszolgáltatójának adatai.',1],
  privacy:['Adatkezelési tájékoztató | NuForged','Hogyan kezeli a NuForged a személyes adataidat: foglalás, űrlapok, hírlevél, Google Analytics és a jogaid.',1],
  cookie:['Süti tájékoztató | NuForged','Milyen sütiket használ a NuForged weboldal, és hogyan módosíthatod a beállításaidat.',1],
+ 'post-unnepek':['Ünnepek szakítás után: így éld túl a karácsonyt | NuForged','Első karácsony szakítás vagy válás után? Konkrét terv a legnehezebb napokra: program, no contact, alkohol, gyerekek, és mit tegyél, ha nagyon nehéz.'],
+ 'post-alvas':['Szakítás után nem tudok aludni: esti rutin | NuForged','Szakítás után nem tudsz aludni, éjjel jön a rágódás? Miért pont este, és egy 7 lépéses esti rutin, ami segít visszatalálni az alváshoz.'],
+ 'post-uj-ev':['Új év szakítás után: célok, amik megmaradnak | NuForged','Újrakezdés szakítás után az új évben: hogyan tűzz ki kevesebb, kisebb, de tartós célt, ami februárban is él. Sablonnal.'],
+ 'post-onbizalom':['Önbizalom szakítás után: újraépítés férfiként | NuForged','Szakítás után úgy érzed, nem voltál elég? Miért sérül az önbizalom, és 6 gyakorlati lépés, amivel férfiként újraépítheted.'],
  'post-mikor-lesz-jobb':['Szakítás után mikor lesz jobb? Idővonal hétről hétre | NuForged','Mikor lesz jobb szakítás után? Az első héttől a harmadik hónapig: mire számíts, mi lassít, mi gyorsít, és mikor kérj segítséget.'],
  'post-mennyi-ido':['Szakítás feldolgozása: mennyi idő, és mitől függ? | NuForged','Mennyi idő feldolgozni egy szakítást? Hét tényező, amitől függ, jelek, hogy haladsz, és mikor érdemes szakemberhez fordulni.'],
  'post-valas-utan':['Válás után férfiként: hogyan kezdd újra | NuForged','Válás után férfiként: stabilitás, jogi ügyek, apaság, barátságok és újrakezdés. Gyakorlati lépések az első hónapokra.'],
@@ -34,6 +38,10 @@ en:{
  impresszum:['Legal notice | NuForged','Details of the NuForged website operator and hosting provider.',1],
  privacy:['Privacy policy | NuForged','How NuForged handles your personal data: booking, forms, newsletter, Google Analytics and your rights.',1],
  cookie:['Cookie policy | NuForged','Which cookies the NuForged website uses and how to change your settings.',1],
+ 'post-unnepek':['The holidays after a breakup: getting through Christmas | NuForged','First Christmas after a breakup or divorce? A concrete plan for the hardest days: plans, no contact, alcohol, kids, and what to do if it gets too much.'],
+ 'post-alvas':['Can’t sleep after a breakup? An evening routine | NuForged','Can’t sleep after a breakup because of night-time rumination? Why it hits at night, and a 7-step evening routine that helps.'],
+ 'post-uj-ev':['A new year after a breakup: goals that last | NuForged','Starting over in the new year after a breakup: fewer, smaller, lasting goals that are still alive in February. With a template.'],
+ 'post-onbizalom':['Rebuilding confidence after a breakup, as a man | NuForged','Feel you weren’t enough after a breakup? Why confidence breaks, and 6 practical steps to rebuild it as a man.'],
  'post-mikor-lesz-jobb':['When does it get better after a breakup? Week by week | NuForged','When does it get better after a breakup? From week one to month three: what to expect, what slows it, what speeds it up.'],
  'post-mennyi-ido':['How long does it take to get over a breakup? | NuForged','How long it takes to get over a breakup, the seven factors it depends on, and signs you are moving forward.'],
  'post-valas-utan':['Starting over as a man after divorce | NuForged','Starting over after divorce as a man: stability, legal matters, fatherhood, friendships. Practical steps for the first months.'],
@@ -43,7 +51,8 @@ en:{
  'post-sztoicizmus':['Stoicism basics: 4 virtues and 3 daily practices | NuForged','Stoicism for beginners: the four Stoic virtues and three simple daily practices that help after a breakup.'],
  'post-no-contact':['The no contact rule after a breakup | NuForged','No contact is not a trick to win your ex back. It’s a boundary you set for yourself. Why it’s hard and how to keep it.']}};
 const DATES={'post-mikor-lesz-jobb':'2026-12-12','post-mennyi-ido':'2026-12-12','post-valas-utan':'2026-12-12','post-van-meg-esely':'2026-12-12','post-sztoikus-idezetek':'2026-12-12','post-fajdalom':'2026-12-09','post-sztoicizmus':'2026-12-09','post-no-contact':'2026-12-09'};
-exports.meta=(r,info)=>{const v=T[r.l][r.page];if(!v)throw new Error('no SEO text for '+r.l+' '+r.page);return{title:v[0],desc:v[1],noindex:false,lowprio:!!v[2],lastmod:DATES[r.page]}};
+const dateOf=(r,info)=>{if(DATES[r.page])return DATES[r.page];const po=r.page.startsWith('post-')&&info.POSTS.find(x=>x.id==r.page.slice(5));return po&&po.pub};
+exports.meta=(r,info)=>{const v=T[r.l][r.page];if(!v)throw new Error('no SEO text for '+r.l+' '+r.page);return{title:v[0],desc:v[1],noindex:false,lowprio:!!v[2],lastmod:dateOf(r,info)}};
 
 exports.ld=(r,info,m,url)=>{const B='https://nuforged.com';const ORG=B+'/#nuforged',PER=B+'/#buza-tamas';const hu=r.l=='hu';
  const graph=[
@@ -61,7 +70,7 @@ exports.ld=(r,info,m,url)=>{const B='https://nuforged.com';const ORG=B+'/#nuforg
  {'@type':r.page=='about'?'ProfilePage':(r.page=='contact'?'ContactPage':(r.page.startsWith('post-')?'WebPage':'WebPage')),'@id':url+'#webpage',url,name:m.title,description:m.desc,inLanguage:r.l,isPartOf:{'@id':B+'/#website'},about:{'@id':r.page=='about'?PER:ORG},...(r.page=='about'?{mainEntity:{'@id':PER}}:{})}];
  if(r.page=='home'){graph.push({'@type':'FAQPage','@id':url+'#faq',inLanguage:r.l,mainEntity:info.FAQS[r.l].map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))})}
  if(r.page.startsWith('post-')){const id=r.page.slice(5);const po=info.POSTS.find(x=>x.id==id);
-  graph.push({'@type':'BlogPosting','@id':url+'#article',headline:po[r.l].t,description:po[r.l].d,inLanguage:r.l,datePublished:DATES[r.page],dateModified:DATES[r.page],
+  graph.push({'@type':'BlogPosting','@id':url+'#article',headline:po[r.l].t,description:po[r.l].d,inLanguage:r.l,datePublished:dateOf(r,info),dateModified:dateOf(r,info),
    author:{'@id':PER},publisher:{'@id':ORG},mainEntityOfPage:{'@id':url+'#webpage'},image:B+'/og.png',timeRequired:'PT'+po.min+'M'})}
  if(r.page!='home'){graph.push({'@type':'BreadcrumbList','@id':url+'#breadcrumb',itemListElement:[{'@type':'ListItem',position:1,name:hu?'Kezdőlap':'Home',item:B+(hu?'/':'/en/')},{'@type':'ListItem',position:2,name:m.title.split(' | ')[0].split(' – ')[0],item:url}]})}
  return{'@context':'https://schema.org','@graph':graph}};

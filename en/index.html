@@ -319,7 +319,7 @@ main>section:first-child{position:relative;overflow:hidden}main>section:first-ch
 .cue i{width:1px;height:46px;background:linear-gradient(var(--line),var(--line));position:relative;overflow:hidden}.cue i::after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--moss);animation:cue 1.8s cubic-bezier(.6,0,.2,1) infinite}@keyframes cue{to{top:100%}}
 @media(max-width:760px){.cue{display:none}}
 /* masked heading reveal */
-.mline{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}.mline>span{display:inline-block;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--wi)*.05s)}
+.mline{display:inline-block;overflow:hidden;vertical-align:top;padding:.18em 0 .08em;margin:-.18em 0 -.08em}.mline>span{display:inline-block;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--wi)*.05s)}
 .msplit.in .mline>span,.msplit:not(.rv) .mline>span{transform:none}
 /* horizontal pinned phases */
 .hpin{position:relative}
@@ -420,7 +420,188 @@ en:{nav:[['services','Services'],['about','About me'],['club','Club'],['stoicism
 };
 
 /* ---------- blog posts ---------- */
-const POSTS=[
+/* Posts with a future pub date (YYYY-MM-DD, Budapest time) stay hidden until that day; a daily GitHub Action rebuilds the site. */
+const ALL_POSTS=[
+{id:'onbizalom',pub:'2027-01-10',ph:1,bg:'var(--sand)',min:7,
+ hu:{t:'Önbizalom szakítás után: hogyan építsd újra férfiként',d:'Egy szakítás után sok férfi úgy érzi, nem elég jó. Miért törik meg ilyenkor az önbizalom, és hat gyakorlati lépés az újraépítéshez.',date:'2027. január 10.',body:`
+<p>„Nem voltam elég.” Ez az egyik leggyakoribb mondat, amit szakítás után a férfiak magukban hordanak, még ha hangosan soha nem is mondják ki. Akár te mentél el, akár téged hagytak el, az önbizalom ilyenkor szinte mindig sérül.</p>
+<p>A jó hír: az önbizalom nem érzés, amire várni kell. Hanem valami, amit építeni lehet, és ezt pontosan ugyanúgy lehet csinálni, mint az izomépítést.</p>
+<h2>Miért törik meg?</h2>
+<p>Egy hosszú kapcsolatban az identitásod egy része a párkapcsolatban élt. Te voltál a férje, a párja, a családapa. Ha ez megszűnik, nemcsak egy ember tűnik el, hanem egy szerep is. A fej pedig azt a következtetést vonja le: „velem van a baj.” Ez ritkán igaz, de nagyon meggyőzően hangzik.</p>
+<h2>1. Válaszd szét a tényeket és a történetet</h2>
+<p>Tény: a kapcsolat véget ért. Történet: „senki nem fog szeretni”, „mindig elrontom”. Írd le a két listát külön. A tényekkel dolgozni lehet. A történet csak egy vélemény, amit a fájdalom írt.</p>
+<h2>2. Vállald a saját részed, de csak azt</h2>
+<p>Egy kapcsolat két emberen múlik. Nézd meg őszintén, mi volt a te részed: mit csinálnál másképp? Ez nem önostorozás, hanem tanulás. Ami nem a te részed, azt pedig tedd le. Nem kell mindkettőtök hibáját cipelned.</p>
+<h2>3. Tarts be kis ígéreteket magadnak</h2>
+<p>Az önbizalom alapja az, hogy megbízol magadban. Ezt úgy építed, hogy betartod, amit megígérsz magadnak. Holnap 7-kor kelsz? Kelj 7-kor. Hétfőn edzés? Menj el. Minden betartott ígéret egy tégla.</p>
+<h2>4. Edzés: a leggyorsabb visszajelzés</h2>
+<p>A test változásait látod és érzed: erősebb leszel, jobban alszol, másképp tartod magad. A sport nekem is a kalapácsom volt. Nem a külső miatt, hanem mert minden edzés azt mondja: <em>képes vagy rá.</em></p>
+<h2>5. Építs valamit, ami csak a tiéd</h2>
+<p>Egy készség, egy projekt, egy hobbi, amit a kapcsolat alatt félretettél. Hangszer, nyelv, egy saját vállalkozás ötlete, egy túra, amit mindig meg akartál csinálni. Ami a tiéd, azt senki nem viheti el.</p>
+<h2>6. Férfiak, akikkel őszintén beszélhetsz</h2>
+<p>A szégyen a csendben nő. Ha van egy-két férfi a környezetedben, akivel nem csak a meccsről és a munkáról beszélsz, sokkal gyorsabban helyreáll az önbecsülés. Ha nincs ilyen, ezért jött létre a <a href="#club">NuForged férfi klub</a>: maximum négy férfi, hetente egyszer.</p>
+<blockquote>„Ne vitatkozz tovább arról, milyen egy jó ember. Légy az.” (Marcus Aurelius, Elmélkedések 10.16)</blockquote>
+<h2>Mikor randizz újra?</h2>
+<p>Ha azért randizol, hogy bebizonyítsd magadnak, hogy még vonzó vagy, az ritkán segít. Ha azért, mert kíváncsi vagy egy új emberre, és már nem az exedről szól a beszélgetés, akkor jó jel. Ebben segít ez a cikk is: <a href="#post-van-meg-esely">Szakítás után van még esély?</a></p>
+<p>Ha szeretnéd egy tervvel újraépíteni magad, <a href="#booking">beszéljünk 30 percet ingyen</a>.</p>`},
+ en:{t:'Rebuilding your confidence after a breakup, as a man',d:'After a breakup many men feel they weren’t enough. Why confidence breaks at this point, and six practical steps to rebuild it.',date:'10 January 2027',body:`
+<p>“I wasn’t enough.” It’s one of the most common sentences men carry after a breakup, even if they never say it out loud. Whether you left or were left, confidence almost always takes a hit.</p>
+<p>The good news: confidence isn’t a feeling you wait for. You build it, much the way you build muscle.</p>
+<h2>Why it breaks</h2>
+<p>In a long relationship part of your identity lived in it: husband, partner, family man. When it ends, a role disappears, not only a person. Your mind concludes “something’s wrong with me”. It’s rarely true, but it sounds convincing.</p>
+<h2>1. Separate facts from story</h2>
+<p>Fact: the relationship ended. Story: “no one will love me”, “I always ruin it”. Write two lists. Facts you can work with. The story is an opinion written by pain.</p>
+<h2>2. Own your part, and only your part</h2>
+<p>Look honestly at what you’d do differently. That’s learning, not self-punishment. What isn’t yours, put down. You don’t have to carry both people’s mistakes.</p>
+<h2>3. Keep small promises to yourself</h2>
+<p>Confidence rests on trusting yourself, and you build that by doing what you said you’d do. Up at 7? Get up at 7. Training on Monday? Go. Every kept promise is a brick.</p>
+<h2>4. Training: the fastest feedback</h2>
+<p>You see and feel the change: stronger, better sleep, different posture. Sport was my hammer too, not for looks, but because every session says: <em>you can.</em></p>
+<h2>5. Build something that’s only yours</h2>
+<p>A skill, a project, a hobby you put aside: an instrument, a language, a business idea, a hike you always wanted to do. What’s yours, no one can take.</p>
+<h2>6. Men you can talk to honestly</h2>
+<p>Shame grows in silence. One or two men you can talk to about more than football and work make a big difference. If you don’t have them, that’s why the <a href="#club">NuForged men’s club</a> exists: four men at most, once a week.</p>
+<blockquote>“Waste no more time arguing about what a good man should be. Be one.” (Marcus Aurelius, Meditations 10.16)</blockquote>
+<h2>When to date again</h2>
+<p>Dating to prove you’re still attractive rarely helps. Dating because you’re curious about a new person, and the conversation is no longer about your ex, is a good sign. See also: <a href="#post-van-meg-esely">Is there still a chance after a breakup?</a></p>
+<p>Want a plan to rebuild? <a href="#booking">Let’s talk for 30 minutes, free.</a></p>`}},
+{id:'uj-ev',pub:'2027-01-03',ph:4,bg:'var(--sage)',min:6,
+ hu:{t:'Új év szakítás után: célok, amelyek tényleg megmaradnak',d:'Az újév jó alkalom az újrakezdésre, ha nem a nagy fogadalmakra építesz. Hogyan tűzz ki szakítás után olyan célokat, amelyek februárban is élnek.',date:'2027. január 3.',body:`
+<p>Január elsején sok férfi fogadja meg, hogy „idén minden más lesz”: edzés minden nap, nulla alkohol, új munka, és persze túl lesz rajta. Február közepére a legtöbb fogadalom elfogy. Szakítás után pedig ez még egy kudarcélmény, amire nincs szükséged.</p>
+<p>Van jobb út: kevesebb, kisebb, de tartós cél.</p>
+<blockquote>„Semmi sem a miénk, Lucilius, csak az idő.” (Seneca, Levelek Luciliushoz 1.3)</blockquote>
+<h2>1. Ne az exed körül fogalmazz célt</h2>
+<p>„Idén túllépek rajta” vagy „megmutatom neki” nem cél, hanem még mindig róla szól. Fogalmazz úgy, hogy te legyél a mondat középpontjában: „Idén lefutom az első félmaratonomat.” „Idén újra lesz két barátom, akikkel hetente beszélek.”</p>
+<h2>2. Három terület, egy-egy cél</h2>
+<p>Válassz hármat ezek közül: test, kapcsolatok, munka, pénz, otthon, tanulás. Mindegyikre egy cél. Ennyi. Aki tíz célt tűz ki, az egyet sem teljesít.</p>
+<h2>3. Szokás, nem eredmény</h2>
+<p>„Lefogyok 10 kilót” helyett: „hetente háromszor edzek”. Az eredményt nem tudod irányítani, a szokást igen. Ez tiszta sztoicizmus: arra figyelj, ami a te kezedben van. Erről bővebben: <a href="#post-sztoicizmus">A sztoicizmus alapjai</a>.</p>
+<h2>4. Kezdd nevetségesen kicsiben</h2>
+<p>Napi tíz fekvőtámasz. Heti egy hívás egy régi barátnak. Napi öt perc napló. A kis szokás elsőre komolytalannak tűnik, de pont ezért marad meg. Ha megy, növeld.</p>
+<h2>5. Egy nagy kihívás az év közepére</h2>
+<p>Legyen egy dátum a naptárban, ami felé haladsz: egy félmaraton, egy hegymászás, egy versenyedzés, egy önálló utazás. Valami, ami egy kicsit ijeszt. A szakítás után ez adja meg az irányt, és ez lesz az a pillanat, amikor érzed: újrakovácsolódtál.</p>
+<h2>6. Számolj a visszaesésekkel</h2>
+<p>Lesz hét, amikor kimarad az edzés, és lesz este, amikor megint ráírsz a profiljára. Ez nem a terv vége. A szabály egyszerű: kétszer egymás után ne hagyd ki. Egy kihagyás véletlen, kettő már új szokás.</p>
+<h2>7. Negyedévente nézz rá</h2>
+<p>Március végén, június végén, szeptember végén ülj le egy órára: mi működik, mi nem, mit változtatsz. A cél nem kőbe vésett, hanem iránytű.</p>
+<h2>Egy egyszerű sablon</h2>
+<ul><li><b>Test:</b> hetente 3 edzés, júniusban félmaraton.</li><li><b>Kapcsolatok:</b> hetente egy találkozó vagy hívás egy baráttal.</li><li><b>Fej:</b> esténként 5 perc napló, havonta egy könyv.</li></ul>
+<p>A NuForged program utolsó fázisa, a <a href="#services">Szárnyalás</a>, pont egy ilyen 12 hónapos tervvel zárul. Ha szeretnéd, közösen is összerakhatjuk: <a href="#booking">foglalj egy ingyenes beszélgetést</a>.</p>`},
+ en:{t:'A new year after a breakup: goals that actually last',d:'New Year is a good moment to start over, as long as you don’t bet on big resolutions. How to set goals after a breakup that are still alive in February.',date:'3 January 2027',body:`
+<p>On 1 January many men promise that “this year everything changes”: training every day, zero alcohol, a new job, and of course being over her. By mid-February most resolutions are gone, and after a breakup that’s one more failure you don’t need.</p>
+<p>There’s a better way: fewer, smaller, lasting goals.</p>
+<blockquote>“Nothing, Lucilius, is ours, except time.” (Seneca, Letters to Lucilius 1.3)</blockquote>
+<h2>1. Don’t build goals around your ex</h2>
+<p>“Get over her” or “show her” still revolves around her. Put yourself at the centre: “This year I’ll run my first half marathon.” “This year I’ll have two friends I talk to every week.”</p>
+<h2>2. Three areas, one goal each</h2>
+<p>Pick three: body, relationships, work, money, home, learning. One goal each. Set ten and you’ll reach none.</p>
+<h2>3. Habits, not outcomes</h2>
+<p>Instead of “lose 10 kilos”: “train three times a week”. You can’t control the outcome, you can control the habit. That’s Stoicism in one line. More here: <a href="#post-sztoicizmus">Stoicism basics</a>.</p>
+<h2>4. Start ridiculously small</h2>
+<p>Ten push-ups a day. One call a week to an old friend. Five minutes of journaling. Small habits stick precisely because they look too small. Grow them once they hold.</p>
+<h2>5. One big challenge for mid-year</h2>
+<p>Put a date in the calendar: a half marathon, a climb, a solo trip. Something a little scary. It gives the year direction, and it’s where you’ll feel you’ve been reforged.</p>
+<h2>6. Expect setbacks</h2>
+<p>You’ll miss workouts and you’ll look at their profile again. The rule: never miss twice in a row. Once is an accident, twice is a new habit.</p>
+<h2>7. Review every quarter</h2>
+<p>End of March, June, September: one hour on what works, what doesn’t, what you’ll change. The goal is a compass, not a carving.</p>
+<h2>A simple template</h2>
+<ul><li><b>Body:</b> 3 workouts a week, a half marathon in June.</li><li><b>People:</b> one meeting or call with a friend every week.</li><li><b>Mind:</b> 5 minutes of journaling each evening, one book a month.</li></ul>
+<p>The last phase of the NuForged program, <a href="#services">Rising</a>, ends with exactly this kind of 12-month plan. <a href="#booking">Book a free call</a> and we can build yours together.</p>`}},
+{id:'alvas',pub:'2026-12-27',ph:2,bg:'var(--lake)',min:6,
+ hu:{t:'Szakítás után nem tudok aludni: esti rutin a rágódás ellen',d:'Az álmatlanság a szakítás egyik legkimerítőbb tünete. Mi történik ilyenkor a fejedben, és egy egyszerű esti rutin, ami segít.',date:'2026. december 27.',body:`
+<p>Napközben valahogy megy. Dolgozol, intézed a dolgokat, talán még nevetsz is. Aztán lefekszel, leoltod a villanyt, és elindul a film: mi lett volna, ha; mit csinál most; mit rontottál el. Hajnali kettő, és még mindig ébren vagy.</p>
+<p>Ez az egyik leggyakoribb dolog, amit szakítás után a férfiak mesélnek. Nem vagy egyedül vele, és van rá megoldás.</p>
+<h2>Miért pont este?</h2>
+<p>Napközben a figyelmedet leköti a munka és a teendők. Este ez eltűnik, és a fej azzal foglalkozik, ami nyitva maradt. A szakítás pedig egy hatalmas, nyitott ügy. A stressz miatt a test is készenlétben van: magasabb a pulzus, feszültek az izmok, nehéz elengedni.</p>
+<blockquote>„Gyakrabban szenvedünk képzeletben, mint a valóságban.” (Seneca, Levelek Luciliushoz 13.4)</blockquote>
+<h2>Esti rutin hét lépésben</h2>
+<h3>1. Fix lefekvési és ébredési idő</h3>
+<p>Akkor is ugyanakkor kelj, ha rosszul aludtál. Ez a legerősebb eszköz, amivel a belső órát vissza lehet állítani. Hétvégén is.</p>
+<h3>2. Képernyő le egy órával előtte</h3>
+<p>Különösen az ő profilja. Az éjszakai görgetés a legbiztosabb módja annak, hogy hajnalig ébren maradj. Tedd a telefont a hálószobán kívülre, és vegyél egy egyszerű ébresztőórát.</p>
+<h3>3. Írd ki a fejedből</h3>
+<p>Lefekvés előtt tíz perc papír és toll. Mi járt ma a fejedben? Mi az, amin tudsz változtatni, és mi az, amin nem? A sztoikusok ezt esti számvetésnek hívták. Ami le van írva, azt a fej el tudja engedni.</p>
+<h3>4. Egy aggódós idősáv napközben</h3>
+<p>Ha a gondolatok este jönnek elő, adj nekik napközben helyet: délután 15 percet, amikor szándékosan végiggondolod őket. Este, ha előjönnek, mondd magadnak: „holnap 5-kor ráérsz.”</p>
+<h3>5. Légzés az ágyban</h3>
+<p>Négy ütemre be, négyet tarts, négyre ki, négyet tarts. Négy kör. Ha jobban segít, a kilégzés legyen hosszabb, mint a belégzés. Ez lelassítja a pulzust.</p>
+<h3>6. Ha 20 perc után sem megy, kelj fel</h3>
+<p>Ne forgolódj az ágyban. Menj ki, olvass valami unalmasat gyenge fénynél, és csak akkor feküdj vissza, ha álmos vagy. Így az ágy nem a rágódás helye lesz.</p>
+<h3>7. Napközben: mozgás és fény</h3>
+<p>Reggel menj ki a fényre, napközben mozogj. Délután négy után ne igyál kávét, este alkoholt se a jobb alvás reményében: elaltat, de felébreszt.</p>
+<h2>Mennyi idő, amíg javul?</h2>
+<p>Ha tartod a rutint, a legtöbben két-három hét alatt érzik a különbséget. Nem egyik napról a másikra, de egyre több lesz a jó éjszaka. Ha többet szeretnél tudni arról, mi vár rád, olvasd el ezt: <a href="#post-mikor-lesz-jobb">Szakítás után mikor lesz jobb?</a></p>
+<h2>Mikor fordulj orvoshoz?</h2>
+<p>Ha hetek óta szinte nem alszol, ha az alváshiány miatt nem tudsz dolgozni vagy vezetni, vagy ha reménytelennek érzed az egészet, keress fel orvost vagy pszichológust. Ez nem kudarc, hanem okos döntés.</p>
+<p>A NuForged program első fázisa, a <a href="#services">Hamu</a>, pont erről szól: alvás, napirend, túlélés. <a href="#booking">Beszéljünk 30 percet ingyen.</a></p>`},
+ en:{t:'Can’t sleep after a breakup? An evening routine against rumination',d:'Insomnia is one of the most draining parts of a breakup. What happens in your head at night, and a simple evening routine that helps.',date:'27 December 2026',body:`
+<p>During the day you cope. You work, you get things done, maybe you even laugh. Then you lie down, switch off the light, and the film starts: what if; what are they doing now; what did I get wrong. It’s 2 a.m. and you’re still awake.</p>
+<p>It’s one of the most common things men tell me after a breakup. You’re not alone with it, and there is a way out.</p>
+<h2>Why at night?</h2>
+<p>During the day work and tasks hold your attention. At night that disappears and your mind turns to whatever is still open, and a breakup is a huge open file. Stress keeps your body on alert too: higher pulse, tense muscles, hard to let go.</p>
+<blockquote>“We suffer more often in imagination than in reality.” (Seneca, Letters to Lucilius 13.4)</blockquote>
+<h2>An evening routine in seven steps</h2>
+<h3>1. Fixed bed and wake times</h3><p>Get up at the same time even after a bad night, weekends included. It’s the strongest tool for resetting your body clock.</p>
+<h3>2. Screens off an hour before</h3><p>Especially their profile. Leave the phone outside the bedroom and buy a cheap alarm clock.</p>
+<h3>3. Write it out of your head</h3><p>Ten minutes with pen and paper: what was on your mind, what you can change and what you can’t. The Stoics called it the evening review. What’s written down, the mind can let go.</p>
+<h3>4. A worry slot during the day</h3><p>Give the thoughts 15 deliberate minutes in the afternoon. When they show up at night, tell yourself: “tomorrow at five.”</p>
+<h3>5. Breathe in bed</h3><p>In for four, hold for four, out for four, hold for four. Four rounds. A longer out-breath slows your pulse.</p>
+<h3>6. Not asleep after 20 minutes? Get up</h3><p>Read something dull in low light and go back only when you’re sleepy, so the bed doesn’t become the place you ruminate.</p>
+<h3>7. During the day: movement and light</h3><p>Get outside in the morning, move during the day. No coffee after 4 p.m., and no alcohol as a sleep aid: it knocks you out and then wakes you up.</p>
+<h2>How long until it improves?</h2>
+<p>With the routine, most people notice a difference within two or three weeks. See also: <a href="#post-mikor-lesz-jobb">When does it get better after a breakup?</a></p>
+<h2>When to see a doctor</h2>
+<p>If you’ve barely slept for weeks, can’t work or drive safely, or everything feels hopeless, see a doctor or psychologist. That’s a smart decision, not a failure.</p>
+<p>The first phase of the NuForged program, <a href="#services">Ashes</a>, is exactly about sleep, routine and getting through. <a href="#booking">Let’s talk for 30 minutes, free.</a></p>`}},
+{id:'unnepek',pub:'2026-12-20',ph:3,bg:'var(--clay)',min:6,
+ hu:{t:'Ünnepek szakítás után: hogyan éld túl a karácsonyt',d:'Az első karácsony egy szakítás vagy válás után a legnehezebb napok közé tartozik. Konkrét terv a december 24-től január 1-ig tartó hétre.',date:'2026. december 20.',body:`
+<p>Ha nemrég ért véget a kapcsolatod, a december különösen kegyetlen tud lenni. Mindenhol párok, családi képek, közös programok, és a reklámok is azt sugallják, hogy most mindenkinek jó. Neked meg nem az. Ez nem a te hibád, és nem is gyengeség: az ünnepek felnagyítják a hiányt.</p>
+<p>A jó hír: ezt a pár napot nem kell „élvezni”. Elég, ha jól átvészeled. Ehhez kell egy terv.</p>
+<h2>Miért nehezebb most?</h2>
+<p>Az ünnepekhez szokások kötődnek: kivel, hol, hogyan töltöttétek. Most minden szokás egy üres hely. Ráadásul megáll a hétköznapi ritmus, nincs munka, ami lekötne, és sok a szabad óra a rágódásra. Ha gyerekeid vannak, és nem veled töltik az egész ünnepet, az még egy réteg.</p>
+<h2>1. Tervezd meg előre a három legnehezebb napot</h2>
+<p>Szenteste, karácsony és szilveszter. Mindegyikre legyen egy konkrét program, legalább félig. Nem kell nagy dolog: ebéd a családdal vagy egy baráttal, egy hosszabb túra, egy edzés, egy film délután. Ami számít, hogy ne üres naptárral ébredj.</p>
+<p>Írd le papírra: <em>reggel, délután, este</em>. Az esték a legnehezebbek, oda tegyél valami kézzelfoghatót.</p>
+<h2>2. Mondd el valakinek, hogy nehéz</h2>
+<p>A legtöbb férfi ilyenkor „jól vagyok”-ot mond. Elég egy ember, akinek őszintén megírod: „Idén nehéz lesz a karácsony. Ráérsz 25-én egy sétára?” Meg fogsz lepődni, hányan örülnek, hogy szóltál.</p>
+<h2>3. Gyerekekkel: a nap az övék</h2>
+<p>Ha elváltál, és a gyerekek egy része az ünnepnek a másik szülőnél van, egyeztessétek előre, és tartsd magad hozzá. A gyerekeknek nem a tökéletes karácsony kell, hanem hogy ne érezzék a feszültséget. Ha veled vannak, legyél jelen: telefon el, közös program. Ha nem, az a nap a tiéd: ne üres lakásban várd, hogy elteljen.</p>
+<h2>4. No contact az ünnepekre is</h2>
+<p>A karácsony az egyik legerősebb csábítás, hogy írj neki. „Csak boldog karácsonyt kívánok.” A legtöbbször ez nem kedvesség, hanem egy ajtó, amit utána nehéz becsukni. Ha a <a href="#post-no-contact">no contact</a> szabályt tartod, tartsd most is. Ha gyerekek miatt kell beszélnetek, maradjatok a logisztikánál.</p>
+<h2>5. Alkohol: tudatosan</h2>
+<p>Az ünnepek alatt könnyű „csak még egy pohárral” elzsibbasztani a hiányt. Rövid távon működik, másnap rosszabb. Dönts előre: mennyit iszol, és melyik estén. A legnehezebb estén inkább ne.</p>
+<h2>6. Mozogj minden nap</h2>
+<p>Egy hosszú séta a hidegben, egy futás, egy edzés. A mozgás nem oldja meg a szakítást, de kiüríti a fejet, és este könnyebb lesz elaludni. Az ünnepek alatt ez az egyik legjobb befektetés.</p>
+<h2>7. Csinálj egy új szokást</h2>
+<p>Ne a régit próbáld meg egyedül újrajátszani. Legyen valami, ami csak a tiéd: egy reggeli túra karácsony napján, egy közös főzés a testvéreddel, egy könyv, amit az ünnepekre tettél félre. Egy új szokás nem helyettesíti a régit, de jelzi: az életed megy tovább.</p>
+<blockquote>„Az ember sehol sem talál csendesebb, zavartalanabb menedéket, mint a saját lelkében.” (Marcus Aurelius, Elmélkedések 4.3)</blockquote>
+<h2>Ha nagyon nagy a baj</h2>
+<p>Ha az ünnepek alatt úgy érzed, nem bírod tovább, ne maradj egyedül vele. A 116-123 lelki elsősegély-vonal ingyenes és éjjel-nappal hívható, vészhelyzetben hívd a 112-t.</p>
+<p>Ha január elején szeretnél tiszta lappal indulni, <a href="#booking">foglalj egy ingyenes 30 perces beszélgetést</a>. Az újév jó pont az újrakezdéshez.</p>`},
+ en:{t:'The holidays after a breakup: how to get through Christmas',d:'The first Christmas after a breakup or divorce is one of the hardest stretches. A concrete plan for the week from 24 December to 1 January.',date:'20 December 2026',body:`
+<p>If your relationship ended recently, December can be brutal. Couples everywhere, family photos, shared plans, and every advert says everyone is happy. You aren’t. That’s not a failure or a weakness: the holidays magnify what’s missing.</p>
+<p>The good news: you don’t have to enjoy these days. Getting through them well is enough. For that you need a plan.</p>
+<h2>Why it’s harder now</h2>
+<p>The holidays are full of habits: who, where, how you spent them together. Now each habit is an empty space. Work stops, routine stops, and there are hours to ruminate. If you have children who won’t be with you for all of it, that’s another layer.</p>
+<h2>1. Plan the three hardest days in advance</h2>
+<p>Christmas Eve, Christmas Day and New Year’s Eve. Give each one a concrete plan, at least for half the day: lunch with family or a friend, a long hike, a workout, a film. Don’t wake up to an empty calendar. Evenings are hardest, so put something solid there.</p>
+<h2>2. Tell one person it’s hard</h2>
+<p>Most men say “I’m fine”. One honest message is enough: “Christmas will be tough this year. Free for a walk on the 25th?” You’ll be surprised how many people are glad you asked.</p>
+<h2>3. With children: the day is theirs</h2>
+<p>If you’re divorced and the kids spend part of the holidays with their other parent, agree on it early and stick to it. They don’t need a perfect Christmas, they need not to feel the tension. When they’re with you, be present. When they’re not, that day is yours: don’t sit in an empty flat waiting for it to pass.</p>
+<h2>4. No contact still applies</h2>
+<p>“Just wishing you a merry Christmas” is rarely kindness. It’s a door that’s hard to close again. If you keep the <a href="#post-no-contact">no contact rule</a>, keep it now too. If you must talk because of the kids, stick to logistics.</p>
+<h2>5. Alcohol: decide in advance</h2>
+<p>It’s easy to numb the gap with one more glass. It works tonight and costs you tomorrow. Decide beforehand how much and which evening. On the hardest evening, better not.</p>
+<h2>6. Move every day</h2>
+<p>A long walk in the cold, a run, a workout. It won’t fix the breakup, but it clears your head and makes sleep easier.</p>
+<h2>7. Start one new tradition</h2>
+<p>Don’t try to replay the old one alone. Make something that is yours: a Christmas morning hike, cooking with your brother, a book saved for the holidays. It doesn’t replace the old one, but it says your life is moving on.</p>
+<blockquote>“Nowhere can a man find a quieter or more untroubled retreat than in his own soul.” (Marcus Aurelius, Meditations 4.3)</blockquote>
+<h2>If it gets too much</h2>
+<p>If you feel you can’t cope, don’t stay alone with it. In Hungary the 116-123 emotional support line is free and open day and night; in an emergency call 112.</p>
+<p>Want a clean start in January? <a href="#booking">Book a free 30-minute call.</a></p>`}},
 {id:'mikor-lesz-jobb',ph:2,bg:'var(--lake)',min:7,
  hu:{t:'Szakítás után mikor lesz jobb? Idővonal hétről hétre',d:'Nincs varázsdátum, de vannak jól felismerhető szakaszok. Mire számíts az első naptól a harmadik hónapig, és mit tehetsz közben.',date:'2026. december 12.',body:`
 <p>Ez az egyik leggyakoribb kérdés, amit egy szakítás után feltesz magának az ember, általában éjjel, a plafont bámulva: <em>mikor lesz már jobb?</em> Őszinte válasz: nincs egyetlen dátum. De vannak szakaszok, amelyeken szinte mindenki átmegy, és ha tudod, hol tartasz, sokkal kevésbé ijesztő az egész.</p>
@@ -740,6 +921,8 @@ const POSTS=[
 <h2>The point</h2>
 <p>She may come back one day, or not. That isn’t up to you. What is up to you: rebuilding yourself in the meantime. Either way, you win.</p>`}}
 ];
+const TODAY=window.NF_TODAY||new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Budapest'});
+const POSTS=ALL_POSTS.filter(p=>!p.pub||p.pub<=TODAY);
 
 /* ---------- pages ---------- */
 const phases={hu:[['Hamu','1–2. hét','Túlélés: alvás, napirend, mozgás, és egy terv a legnehezebb estékre.'],['Parázs','3–5. hét','A fájdalom feldolgozása elfojtás nélkül. Mi történt, és mi volt a te részed.'],['Kovácsolás','6–9. hét','Újraépítés: értékek, test, határok, barátságok, pénzügyek.'],['Szárnyalás','10–12. hét','Új élet: 12 hónapos terv, egy saját kihívás, és a saját eszköztárad.']],
@@ -998,7 +1181,7 @@ const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},se
 const anchors=['how','apply'];
 const PATHS={hu:{home:'/',services:'/szolgaltatasok/',about:'/rolam/',club:'/ferfi-klub/',stoicism:'/sztoicizmus/',blog:'/blog/',contact:'/kapcsolat/',booking:'/idopontfoglalas/',newsletter:'/hirlevel/',impresszum:'/impresszum/',privacy:'/adatkezelesi-tajekoztato/',cookie:'/suti-tajekoztato/'},
 en:{home:'/en/',services:'/en/services/',about:'/en/about/',club:'/en/mens-club/',stoicism:'/en/stoicism/',blog:'/en/blog/',contact:'/en/contact/',booking:'/en/booking/',newsletter:'/en/newsletter/',impresszum:'/en/legal-notice/',privacy:'/en/privacy-policy/',cookie:'/en/cookie-policy/'}};
-const SLUG={'mikor-lesz-jobb':{hu:'szakitas-utan-mikor-lesz-jobb',en:'when-does-it-get-better-after-a-breakup'},'mennyi-ido':{hu:'szakitas-feldolgozasa-mennyi-ido',en:'how-long-to-get-over-a-breakup'},'valas-utan':{hu:'valas-utan-ferfikent',en:'starting-over-after-divorce'},'van-meg-esely':{hu:'szakitas-utan-van-meg-esely',en:'is-there-still-a-chance-after-a-breakup'},'sztoikus-idezetek':{hu:'sztoikus-idezetek-szakitas-utan',en:'stoic-quotes-after-a-breakup'},fajdalom:{hu:'hogyan-dolgozzam-fel-a-szakitast',en:'how-to-get-over-a-breakup'},sztoicizmus:{hu:'a-sztoicizmus-alapjai',en:'stoicism-basics'},'no-contact':{hu:'no-contact-szabaly',en:'no-contact-rule'}};
+const SLUG={'unnepek':{hu:'unnepek-szakitas-utan',en:'holidays-after-a-breakup'},'alvas':{hu:'szakitas-utan-nem-tudok-aludni',en:'cant-sleep-after-a-breakup'},'uj-ev':{hu:'uj-ev-szakitas-utan',en:'new-year-after-a-breakup'},'onbizalom':{hu:'onbizalom-szakitas-utan',en:'rebuilding-confidence-after-a-breakup'},'mikor-lesz-jobb':{hu:'szakitas-utan-mikor-lesz-jobb',en:'when-does-it-get-better-after-a-breakup'},'mennyi-ido':{hu:'szakitas-feldolgozasa-mennyi-ido',en:'how-long-to-get-over-a-breakup'},'valas-utan':{hu:'valas-utan-ferfikent',en:'starting-over-after-divorce'},'van-meg-esely':{hu:'szakitas-utan-van-meg-esely',en:'is-there-still-a-chance-after-a-breakup'},'sztoikus-idezetek':{hu:'sztoikus-idezetek-szakitas-utan',en:'stoic-quotes-after-a-breakup'},fajdalom:{hu:'hogyan-dolgozzam-fel-a-szakitast',en:'how-to-get-over-a-breakup'},sztoicizmus:{hu:'a-sztoicizmus-alapjai',en:'stoicism-basics'},'no-contact':{hu:'no-contact-szabaly',en:'no-contact-rule'}};
 const isRoute=r=>{r=r.replace(/^en-?/,'')||'home';return r in PATHS.hu||anchors.includes(r)||r=='booking-paid'||r.startsWith('post-')};
 function pathFor(route,lang){let l=lang||L;if(/^en(-|$)/.test(route)){l='en';route=route.replace(/^en-?/,'')||'home'}
  let hash='',q='';if(anchors.includes(route)){hash='#'+route;route='club'}

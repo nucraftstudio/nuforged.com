@@ -11,13 +11,14 @@ const esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g
  await ctx.route('**/*',r=>{const u=new URL(r.request().url());
   if(u.host=='nf.local'){if(/\.[a-z0-9]+$/i.test(u.pathname))return r.fulfill({status:404,body:''});return r.fulfill({status:200,contentType:'text/html',body:tpl})}
   return r.abort()});
+ if(process.env.NF_TODAY)await ctx.addInitScript(d=>{window.NF_TODAY=d},process.env.NF_TODAY);
  const p=await ctx.newPage();
  // collect routes from the app itself
  await p.goto('http://nf.local/');await p.waitForFunction(()=>window.__NF);
- const info=await p.evaluate(()=>({PATHS:__NF.PATHS,SLUG:__NF.SLUG,POSTS:__NF.POSTS.map(x=>({id:x.id,min:x.min,hu:{t:x.hu.t,d:x.hu.d},en:{t:x.en.t,d:x.en.d}})),FAQS:__NF.FAQS}));
+ const info=await p.evaluate(()=>({PATHS:__NF.PATHS,SLUG:__NF.SLUG,POSTS:__NF.POSTS.map(x=>({id:x.id,pub:x.pub,min:x.min,hu:{t:x.hu.t,d:x.hu.d},en:{t:x.en.t,d:x.en.d}})),FAQS:__NF.FAQS}));
  const routes=[];
  for(const l of ['hu','en']){for(const k in info.PATHS[l])routes.push({l,page:k,path:info.PATHS[l][k]});
-  for(const id in info.SLUG)routes.push({l,page:'post-'+id,path:(l=='en'?'/en/blog/':'/blog/')+info.SLUG[id][l]+'/'})}
+  for(const {id} of info.POSTS)routes.push({l,page:'post-'+id,path:(l=='en'?'/en/blog/':'/blog/')+info.SLUG[id][l]+'/'})}
  const alt=r=>{const other=routes.find(x=>x.l!=r.l&&x.page==r.page);return {hu:r.l=='hu'?r.path:other.path,en:r.l=='en'?r.path:other.path}};
  const SEOMAP={};for(const r of routes){const m=seo.meta(r,info);SEOMAP[r.path]={title:m.title,desc:m.desc}}
  const og=BASE+'/og.png';

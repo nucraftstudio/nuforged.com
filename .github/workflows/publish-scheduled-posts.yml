@@ -1,0 +1,50 @@
+# Publishes blog posts whose pub date has arrived.
+# Runs every night just after midnight Budapest time (23:10 UTC), rebuilds the
+# site and commits only if something changed. Can also be started by hand
+# from the Actions tab ("Run workflow").
+name: Publish scheduled posts
+
+on:
+  schedule:
+    - cron: '10 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright
+        run: |
+          npm install --no-save --no-package-lock playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Build site
+        env:
+          TZ: Europe/Budapest
+        run: node tools/build.js
+      - name: Commit and publish if changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -rf node_modules
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No new posts today."
+            exit 0
+          fi
+          git config user.name "nuforged-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish scheduled posts ($(TZ=Europe/Budapest date +%F))"
+          git push
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || true
