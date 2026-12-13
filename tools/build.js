@@ -55,7 +55,8 @@ const esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g
  fs.writeFileSync(path.join(ROOT,'robots.txt'),seo.robots(BASE));
  fs.writeFileSync(path.join(ROOT,'llms.txt'),seo.llms(BASE,info,routes));
  // og image
- const op=await b.newPage({viewport:{width:1200,height:630}});
- await op.setContent(seo.ogHTML(tpl));await op.waitForTimeout(300);await op.screenshot({path:path.join(ROOT,'og.png')});
+ // og.png only when missing or NF_OG=1, so local and CI builds do not keep rewriting it
+ if(process.env.NF_OG||!fs.existsSync(path.join(ROOT,"og.png"))){const op=await b.newPage({viewport:{width:1200,height:630}});
+ await op.setContent(seo.ogHTML(tpl));await op.waitForTimeout(300);await op.screenshot({path:path.join(ROOT,'og.png')});}
  await b.close();console.log('built',out.length,'pages');
 })().catch(e=>{console.error(e);process.exit(1)});
