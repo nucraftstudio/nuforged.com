@@ -106,7 +106,8 @@ header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px s
 .quote{font:italic 400 clamp(24px,3vw,34px)/1.3 var(--serif);max-width:820px;margin:0 auto;text-align:center}
 .quote small{display:block;font:14px var(--sans);color:var(--stone);margin-top:14px;font-style:normal}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
-@media(max-width:760px){.split{grid-template-columns:1fr}}
+.bksplit{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+@media(max-width:760px){.split{grid-template-columns:1fr}}@media(max-width:900px){.bksplit{grid-template-columns:1fr}}
 .path{display:flex;align-items:center;gap:6px;margin:10px 0 24px;flex-wrap:wrap}
 .path svg{width:40px;height:40px}.path i{width:28px;height:1px;background:var(--line)}
 /* prose */
@@ -1106,7 +1107,7 @@ const mountCal=()=>{const el=document.getElementById('calwrap');if(!el)return;el
 if(!calInit[ns]){Cal('init',ns,{origin:'https://app.cal.com'});calInit[ns]=1}
 Cal.ns[ns]('inline',{elementOrSelector:'#calwrap',calLink:CAL[S.type],config:{layout:'month_view',theme:'light'}});
 Cal.ns[ns]('ui',{theme:'light',hideEventTypeDetails:false,layout:'month_view',cssVarsPerTheme:{light:{'cal-brand':'#4E6A56'}}})};
-const bookingPage=l=>{const b=B[l];return `<section class="band"><div class="wrap split" style="grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)"><div><div class="eyebrow">${l=='hu'?'Foglalás':'Booking'}</div><h1>${b.h}</h1><p class="lead">${b.l}</p><div class="path">${ic(1)}<i></i>${ic(2)}<i></i>${ic(3)}<i></i>${ic(4)}</div><p class="muted small">${l=='hu'?'Ingyenes beszélgetés: hétköznap 10:00–15:30. Egyéni alkalom: hétköznap 10:00–15:30 között kezdődő és végződő 60 perces sávokban. Lemondás 24 órával előtte díjmentes.':'Free call: weekdays 10:00–15:30. 1:1 session: 60-minute slots that start and end between 10:00 and 15:30 on weekdays. Free cancellation up to 24 hours before.'}</p></div><div class="card" id="bk">${bookingHTML(l)}</div></div></section>`};
+const bookingPage=l=>{const b=B[l];return `<section class="band"><div class="wrap split bksplit"><div><div class="eyebrow">${l=='hu'?'Foglalás':'Booking'}</div><h1>${b.h}</h1><p class="lead">${b.l}</p><div class="path">${ic(1)}<i></i>${ic(2)}<i></i>${ic(3)}<i></i>${ic(4)}</div><p class="muted small">${l=='hu'?'Ingyenes beszélgetés: hétköznap 10:00–15:30. Egyéni alkalom: hétköznap 10:00–15:30 között kezdődő és végződő 60 perces sávokban. Lemondás 24 órával előtte díjmentes.':'Free call: weekdays 10:00–15:30. 1:1 session: 60-minute slots that start and end between 10:00 and 15:30 on weekdays. Free cancellation up to 24 hours before.'}</p></div><div class="card" id="bk">${bookingHTML(l)}</div></div></section>`};
 
 /* legal */
 P.hu.impresszum=()=>`<section class="band"><div class="prose"><div class="eyebrow">Jogi</div><h1>Impresszum</h1><table class="stack"><tr><th>Adat</th><th>Érték</th></tr>
