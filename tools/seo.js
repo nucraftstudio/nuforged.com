@@ -1,15 +1,16 @@
 // SEO texts and structured data for every page. Edit titles/descriptions here, then run: node tools/build.js
 const T={
 hu:{
- home:['Szakítás feldolgozása férfiaknak – online coaching | NuForged','Szakítás vagy válás után? Online coaching férfiaknak sztoikus eszközökkel, lépésről lépésre. Ingyenes 30 perces első beszélgetés, magyarul.'],
- services:['Coaching szakítás után – árak, ingyenes konzultáció | NuForged','Ingyenes 30 perces konzultáció, 60 perces egyéni coaching 15 000 Ft-ért és zárt férfi klub. Minden online, Google Meeten, magyarul és angolul.'],
+ reset:['Reset Program – 4 hetes újrakezdés szakítás után | NuForged','4 hetes online coachingprogram férfiaknak szakítás után: elfogadás, újraépítés, nézőpont, irány. Napi struktúra és 90 napos terv. Pilot ár: 39 000 Ft.'],
+ home:['Szakítás feldolgozása férfiaknak – online coaching | NuForged','Építsd újra önmagad szakítás vagy válás után. A 4 hetes Reset Program napi struktúrát és 90 napos tervet ad, sztoikus eszközökkel, online. Ingyenes első beszélgetés.'],
+ services:['Coaching szakítás után – árak, ingyenes konzultáció | NuForged','4 hetes Reset Program (pilot ár 39 000 Ft), ingyenes 30 perces ismerkedő beszélgetés, 60 perces egyéni coaching 15 000 Ft és zárt férfi klub. Minden online, Google Meeten, magyarul és angolul.'],
  about:['Buza Tamás – coach férfiaknak szakítás után | NuForged','Buza Tamás vagyok. Egy hosszú kapcsolat vége után magam is végigmentem rajta, ma sztoikus eszközökkel segítek férfiaknak újrakezdeni.'],
  club:['Férfi klub – online férficsoport szakítás után | NuForged','Zárt online férficsoport legfeljebb 4 férfinak, akik szakításon vagy váláson mennek át. Heti videós találkozó és privát WhatsApp-csoport.'],
  stoicism:['Sztoicizmus: a lényege és napi gyakorlatai | NuForged','Mi a sztoicizmus lényege, és hogyan segít egy szakítás után? A négy sztoikus erény és egyszerű napi gyakorlatok a legnehezebb napokra.'],
  blog:['Blog: szakítás feldolgozása és sztoicizmus | NuForged','Cikkek a szakítás feldolgozásáról, a no contact szabályról és a sztoicizmusról, férfiaknak, akik újra akarják kezdeni.'],
  contact:['Kapcsolat – írj nekem | NuForged','Kérdésed van a coachingról vagy a férfi klubról? Írj a hello@nuforged.com címre vagy az űrlapon, munkanapokon 24 órán belül válaszolok.'],
  booking:['Időpontfoglalás – ingyenes 30 perces konzultáció | NuForged','Foglalj ingyenes 30 perces bemutatkozó beszélgetést vagy 60 perces egyéni coachingot. Hétköznap 10:00–15:30, online, Google Meeten.'],
- newsletter:['Sztoikus levél – hírlevél és ingyenes kézikönyv | NuForged','Kéthetente vasárnap egy sztoikus gondolat, egy gyakorlat és egy kérdés. Feliratkozáskor ajándék: Első 30 nap szakítás után kézikönyv.'],
+ newsletter:['Sztoikus levél – hírlevél és ingyenes kézikönyv | NuForged','Minden vasárnap egy sztoikus gondolat, egy gyakorlat és egy kérdés. Feliratkozáskor ajándék: 7 nap a saját irányod visszaszerzéséhez szakítás után kézikönyv.'],
  impresszum:['Impresszum | NuForged','A NuForged weboldal üzemeltetőjének és tárhelyszolgáltatójának adatai.',1],
  privacy:['Adatkezelési tájékoztató | NuForged','Hogyan kezeli a NuForged a személyes adataidat: foglalás, űrlapok, hírlevél, Google Analytics és a jogaid.',1],
  cookie:['Süti tájékoztató | NuForged','Milyen sütiket használ a NuForged weboldal, és hogyan módosíthatod a beállításaidat.',1],
@@ -26,15 +27,16 @@ hu:{
  'post-sztoicizmus':['A sztoicizmus alapjai: 4 erény és 3 napi gyakorlat | NuForged','A sztoicizmus lényege kezdőknek: a négy sztoikus erény és három egyszerű napi gyakorlat, ami szakítás után is kapaszkodót ad.'],
  'post-no-contact':['No contact szabály szakítás után: miért magadat véded | NuForged','A no contact nem trükk, hogy visszaszerezd az exed, hanem egy határ, amit magadért húzol meg. Miért nehéz, és hogyan tartsd be.']},
 en:{
- home:['Breakup coaching for men – online | NuForged','Going through a breakup or divorce? Online coaching for men with Stoic tools, step by step. Free 30-minute first call, in English or Hungarian.'],
- services:['Breakup coaching – prices and free call | NuForged','Free 30-minute call, 60-minute 1:1 coaching for 15,000 HUF, and a closed men’s club. All online on Google Meet, in English or Hungarian.'],
+ reset:['The Reset Program – a 4-week restart after a breakup | NuForged','A 4-week online coaching program for men after a breakup: acceptance, rebuild, perspective, direction. Daily structure and a 90-day plan. Pilot price 39,000 HUF.'],
+ home:['Breakup coaching for men – online | NuForged','Rebuild yourself after a breakup or divorce. The 4-week Reset Program gives you daily structure and a 90-day plan, with Stoic tools, online. Free first call.'],
+ services:['Breakup coaching – prices and free call | NuForged','The 4-week Reset Program (pilot price 39,000 HUF), a free 30-minute intro call, 60-minute 1:1 coaching for 15,000 HUF and a closed men’s club. All online on Google Meet, in English or Hungarian.'],
  about:['Tamás Buza – coach for men after a breakup | NuForged','I’m Tamás Buza. I went through the end of a long relationship myself; today I help men start again with practical Stoic tools.'],
  club:['Men’s club – an online men’s group | NuForged','A closed online group for up to 4 men going through a breakup or divorce. A weekly video meeting and a private WhatsApp group.'],
  stoicism:['Stoicism: its core ideas and daily practices | NuForged','What Stoicism is really about and how it helps after a breakup: the four Stoic virtues and simple daily practices for hard days.'],
  blog:['Blog: getting over a breakup, Stoicism | NuForged','Articles on getting over a breakup, the no contact rule and Stoicism, for men who want to start again.'],
  contact:['Contact | NuForged','Questions about coaching or the men’s club? Email hello@nuforged.com or use the form. I reply within 24 hours on working days.'],
  booking:['Book a free 30-minute call | NuForged','Book a free 30-minute intro call or a 60-minute 1:1 coaching session. Weekdays 10:00–15:30 (Budapest time), online on Google Meet.'],
- newsletter:['The Stoic Letter – newsletter and free guide | NuForged','Every other Sunday: one Stoic thought, one exercise, one question. Free gift when you subscribe: the First 30 days after a breakup guide.'],
+ newsletter:['The Stoic Letter – newsletter and free guide | NuForged','Every Sunday: one Stoic thought, one exercise, one question. Free gift when you subscribe: 7 days to regain your direction.'],
  impresszum:['Legal notice | NuForged','Details of the NuForged website operator and hosting provider.',1],
  privacy:['Privacy policy | NuForged','How NuForged handles your personal data: booking, forms, newsletter, Google Analytics and your rights.',1],
  cookie:['Cookie policy | NuForged','Which cookies the NuForged website uses and how to change your settings.',1],
@@ -58,11 +60,12 @@ exports.ld=(r,info,m,url)=>{const B='https://nuforged.com';const ORG=B+'/#nuforg
  const graph=[
  {'@type':'WebSite','@id':B+'/#website',url:B+'/',name:'NuForged',inLanguage:['hu','en'],publisher:{'@id':ORG}},
  {'@type':'ProfessionalService','@id':ORG,name:'NuForged',url:B+'/',logo:B+'/icon-512.png',image:B+'/og.png',email:'hello@nuforged.com',
-  description:'Online coaching férfiaknak szakítás és válás után, sztoikus eszközökkel. Egyéni coaching, 12 hetes program és zárt online férfi klub, magyarul és angolul.',
-  slogan:'A tűzből erősebben.',founder:{'@id':PER},employee:{'@id':PER},areaServed:{'@type':'Country',name:'Hungary'},availableLanguage:['hu','en'],
+  description:'Sztoikus coaching férfiaknak szakítás és válás után. Fő program: a 4 hetes Reset Program. Egyéni coaching és zárt online férfi klub, magyarul és angolul.',
+  slogan:'Építsd újra önmagad. Találd meg újra az irányt.',founder:{'@id':PER},employee:{'@id':PER},areaServed:{'@type':'Country',name:'Hungary'},availableLanguage:['hu','en'],
   knowsAbout:['szakítás feldolgozása','válás utáni újrakezdés','sztoicizmus','coaching férfiaknak','no contact'],
-  priceRange:'0–15 000 HUF',
-  makesOffer:[{'@type':'Offer',price:'0',priceCurrency:'HUF',url:B+'/idopontfoglalas/',itemOffered:{'@type':'Service',name:'Ingyenes bemutatkozó beszélgetés (30 perc, online)',provider:{'@id':ORG}}},
+  priceRange:'0–59 000 HUF',
+  makesOffer:[{'@type':'Offer',price:'39000',priceCurrency:'HUF',url:B+'/reset-program/',itemOffered:{'@type':'Service',name:'Reset Program: 4 hetes újrakezdési program szakítás után (4 × 60 perc, online)',provider:{'@id':ORG}}},
+   {'@type':'Offer',price:'0',priceCurrency:'HUF',url:B+'/idopontfoglalas/',itemOffered:{'@type':'Service',name:'Ingyenes ismerkedő beszélgetés (30 perc, online)',provider:{'@id':ORG}}},
    {'@type':'Offer',price:'15000',priceCurrency:'HUF',url:B+'/idopontfoglalas/?egyeni',itemOffered:{'@type':'Service',name:'Egyéni coaching alkalom (60 perc, online)',provider:{'@id':ORG}}},
    {'@type':'Offer',url:B+'/ferfi-klub/',itemOffered:{'@type':'Service',name:'NuForged férfi klub (zárt online csoport, max. 4 fő)',provider:{'@id':ORG}}}]},
  {'@type':'Person','@id':PER,name:'Buza Tamás',alternateName:'Tamás Buza',givenName:'Tamás',familyName:'Buza',jobTitle:'Coach',worksFor:{'@id':ORG},url:B+'/rolam/',
@@ -118,21 +121,22 @@ exports.llms=(B,info,routes)=>{const u=(l,p)=>B+routes.find(r=>r.l==l&&r.page==p
  const posts=l=>info.POSTS.map(p=>`- [${p[l].t}](${u(l,'post-'+p.id)}): ${p[l].d}`).join('\n');
  return `# NuForged
 
-> NuForged: online coaching férfiaknak szakítás és válás után, sztoikus eszközökkel. Vezeti: Buza Tamás coach (Magyarország). Nyelv: magyar (fő) és angol. Minden alkalom online, Google Meeten.
-> NuForged is online coaching for men going through a breakup or divorce, using practical Stoic tools. Run by coach Tamás Buza (Hungary). Hungarian first, English too. All sessions are online.
+> NuForged – Építsd újra önmagad. Találd meg újra az irányt. Sztoikus coaching férfiaknak szakítás és válás után; fő program a 4 hetes Reset Program. Vezeti: Buza Tamás coach (Magyarország). Nyelv: magyar (fő) és angol. Minden alkalom online, Google Meeten.
+> NuForged – Rebuild yourself. Regain your direction. Stoic coaching for men after a breakup or divorce; the main offer is the 4-week Reset Program. Run by coach Tamás Buza (Hungary). Hungarian first, English too. All sessions are online.
 
 ## Kinek szól / Who it is for
 Férfiaknak, akik egy hosszabb kapcsolat vagy házasság vége után elakadtak: rágódnak, rosszul alszanak, nem tudják, hogyan tovább. A coaching nem pszichoterápia; krízisben 116-123 (lelki elsősegély) vagy 112.
 
 ## Szolgáltatások és árak / Services and prices
-- Ingyenes bemutatkozó beszélgetés: 30 perc, 0 Ft, hétköznap 10:00–15:30 (budapesti idő). Foglalás: ${u('hu','booking')}
+- Reset Program: 4 hetes online program (elfogadás, újraépítés, nézőpont, irány), 4 × 60 perc, heti feladatok, üzenetes támogatás, 90 napos terv. Pilot ár az első 5 résztvevőnek 39 000 Ft, utána 59 000 Ft: ${u('hu','reset')}
+- Ingyenes ismerkedő beszélgetés: 30 perc, 0 Ft, hétköznap 10:00–15:30 (budapesti idő). Foglalás: ${u('hu','booking')}
 - Egyéni coaching alkalom: 60 perc, 15 000 Ft, online.
-- 12 hetes program négy fázisban (Hamu, Parázs, Kovácsolás, Szárnyalás): ${u('hu','services')}
 - NuForged férfi klub: zárt online csoport, legfeljebb 4 férfi, heti videós találkozó, privát WhatsApp-csoport: ${u('hu','club')}
-- Sztoikus levél: ingyenes hírlevél kéthetente vasárnap, ajándék „Első 30 nap szakítás után” kézikönyvvel: ${u('hu','newsletter')}
+- Sztoikus levél: ingyenes hírlevél minden vasárnap, ajándék „7 nap a saját irányod visszaszerzéséhez” anyaggal: ${u('hu','newsletter')}
 
 ## Fő oldalak (magyar)
 - [Kezdőlap](${u('hu','home')}): szakítás feldolgozása férfiaknak, GYIK
+- [Reset Program](${u('hu','reset')})
 - [Szolgáltatások és árak](${u('hu','services')})
 - [Rólam – Buza Tamás](${u('hu','about')})
 - [Férfi klub](${u('hu','club')})
@@ -144,7 +148,7 @@ Férfiaknak, akik egy hosszabb kapcsolat vagy házasság vége után elakadtak: 
 ${posts('hu')}
 
 ## English pages
-- [Home](${u('en','home')}) · [Services](${u('en','services')}) · [About](${u('en','about')}) · [Men’s club](${u('en','club')}) · [Stoicism](${u('en','stoicism')}) · [Blog](${u('en','blog')}) · [Contact](${u('en','contact')})
+- [Home](${u('en','home')}) · [Reset Program](${u('en','reset')}) · [Services](${u('en','services')}) · [About](${u('en','about')}) · [Men’s club](${u('en','club')}) · [Stoicism](${u('en','stoicism')}) · [Blog](${u('en','blog')}) · [Contact](${u('en','contact')})
 ${posts('en')}
 
 ## Optional
@@ -155,4 +159,4 @@ exports.ogHTML=tpl=>{const sym=tpl.slice(tpl.indexOf('<symbol id="mark"'),tpl.in
  return `<html><body style="margin:0;width:1200px;height:630px;background:#F7F4EE;color:#2E3D35;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif">
 <svg width="0" height="0" style="position:absolute"><defs>${sym}</defs></svg>
 <div style="display:flex;align-items:center;gap:56px"><svg viewBox="0 0 64 64" style="width:260px;height:260px;color:#2E3D35"><use href="#mark"/></svg>
-<div><div style="font-size:96px;line-height:1">NuForged</div><div style="font-family:Arial,sans-serif;font-size:34px;margin-top:22px;color:#4E6A56">Coaching férfiaknak szakítás után</div><div style="font-family:Arial,sans-serif;font-size:26px;margin-top:12px;letter-spacing:.18em;color:#7a8a80">A TŰZBŐL ERŐSEBBEN</div></div></div></body></html>`};
+<div><div style="font-size:96px;line-height:1">NuForged</div><div style="font-family:Arial,sans-serif;font-size:34px;margin-top:22px;color:#4E6A56">Építsd újra önmagad.<br>Találd meg újra az irányt.</div><div style="font-family:Arial,sans-serif;font-size:26px;margin-top:12px;letter-spacing:.18em;color:#7a8a80">THE RESET PROGRAM</div></div></div></body></html>`};
