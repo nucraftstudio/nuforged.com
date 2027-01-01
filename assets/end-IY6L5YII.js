@@ -1,0 +1,1 @@
+import{a as i}from"./c-NCZ26NCE.js";import{a as t,f as s,g as n,h as m,i as p}from"./c-LWII5P7R.js";var o=s(t(".end")),a=new i(t("#tree2"),{seed:4177,soil:"#2E3D35",rc:"#B9C9B4",deep:e=>e*.86,roots:()=>m.size/n,fit:(e,r)=>[e/2,r*.66,Math.min(e*.95,r*.82)]});p(e=>{t("#endh").textContent=e==n?o.all:e?o.some.replace("%",e):o.none,t("#endp").textContent=e==n?o.allp:o.somep});

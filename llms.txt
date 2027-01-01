@@ -1,52 +1,91 @@
 # NuForged
 
-> NuForged – Építsd újra önmagad. Találd meg újra az irányt. Sztoikus coaching férfiaknak szakítás és válás után; fő program a 4 hetes Reset Program. Vezeti: Buza Tamás coach (Magyarország). Nyelv: magyar (fő) és angol. Minden alkalom online, Google Meeten.
-> NuForged – Rebuild yourself. Regain your direction. Stoic coaching for men after a breakup or divorce; the main offer is the 4-week Reset Program. Run by coach Tamás Buza (Hungary). Hungarian first, English too. All sessions are online.
+> Tanuld meg a sztoikus filozófiát a saját helyzeteiden alkalmazni: tisztább gondolkodás, higgadtabb döntések, erősebb belső alap.
+> Use Stoic philosophy in real situations: clearer thinking, calmer decisions, steadier character. Start with a free 7-day introduction.
 
-## Kinek szól / Who it is for
-Férfiaknak, akik egy hosszabb kapcsolat vagy házasság vége után elakadtak: rágódnak, rosszul alszanak, nem tudják, hogyan tovább. A coaching nem pszichoterápia; krízisben 116-123 (lelki elsősegély) vagy 112.
+Buza Tamás, alapító / founder. hello@nuforged.com
 
-## Szolgáltatások és árak / Services and prices
-- Reset Program: 4 hetes online program (elfogadás, újraépítés, nézőpont, irány), 4 × 60 perc, heti feladatok, üzenetes támogatás, 90 napos terv. Pilot ár az első 5 résztvevőnek 39 000 Ft, utána 59 000 Ft: https://nuforged.com/reset-program/
-- Ingyenes ismerkedő beszélgetés: 30 perc, 0 Ft, hétköznap 10:00–15:30 (budapesti idő). Foglalás: https://nuforged.com/idopontfoglalas/
-- Egyéni coaching alkalom: 60 perc, 15 000 Ft, online.
-- NuForged férfi klub: zárt online csoport, legfeljebb 4 férfi, heti videós találkozó, privát WhatsApp-csoport: https://nuforged.com/ferfi-klub/
-- Sztoikus levél: ingyenes hírlevél minden vasárnap, ajándék „7 nap a saját irányod visszaszerzéséhez” anyaggal: https://nuforged.com/hirlevel/
-
-## Fő oldalak (magyar)
-- [Kezdőlap](https://nuforged.com/): szakítás feldolgozása férfiaknak, GYIK
-- [Reset Program](https://nuforged.com/reset-program/)
-- [Szolgáltatások és árak](https://nuforged.com/szolgaltatasok/)
-- [Rólam – Buza Tamás](https://nuforged.com/rolam/)
-- [Férfi klub](https://nuforged.com/ferfi-klub/)
-- [Sztoicizmus](https://nuforged.com/sztoicizmus/)
-- [Blog](https://nuforged.com/blog/)
-- [Kapcsolat](https://nuforged.com/kapcsolat/): hello@nuforged.com
-
-## Cikkek (magyar)
-- [Szakítás után nem tudok aludni: esti rutin a rágódás ellen](https://nuforged.com/blog/szakitas-utan-nem-tudok-aludni/): Az álmatlanság a szakítás egyik legkimerítőbb tünete. Mi történik ilyenkor a fejedben, és egy egyszerű esti rutin, ami segít.
-- [Ünnepek szakítás után: hogyan éld túl a karácsonyt](https://nuforged.com/blog/unnepek-szakitas-utan/): Az első karácsony egy szakítás vagy válás után a legnehezebb napok közé tartozik. Konkrét terv a december 24-től január 1-ig tartó hétre.
-- [Szakítás után mikor lesz jobb? Idővonal hétről hétre](https://nuforged.com/blog/szakitas-utan-mikor-lesz-jobb/): Nincs varázsdátum, de vannak jól felismerhető szakaszok. Mire számíts az első naptól a harmadik hónapig, és mit tehetsz közben.
-- [Szakítás feldolgozása: mennyi idő, és mitől függ?](https://nuforged.com/blog/szakitas-feldolgozasa-mennyi-ido/): Miért tart valakinek hetekig, másnak hónapokig, és mi az, ami tényleg rövidíti a folyamatot. Hét tényező, amire hatással lehetsz.
-- [Válás után férfiként: hogyan kezdd újra](https://nuforged.com/blog/valas-utan-ferfikent/): A válás nem csak egy kapcsolat vége, hanem egy egész élet átrendeződése. Gyakorlati lépések férfiaknak az első hónapokra, gyerekkel vagy anélkül.
-- [Szakítás után van még esély? Mikor érdemes, mikor nem](https://nuforged.com/blog/szakitas-utan-van-meg-esely/): Őszinte szempontok ahhoz, hogy eldöntsd: van-e értelme újrapróbálni, vagy csak a magány és a megszokás beszél belőled.
-- [Sztoikus idézetek a szakítás utáni napokra](https://nuforged.com/blog/sztoikus-idezetek-szakitas-utan/): Tíz gondolat Senecától, Epiktétosztól és Marcus Aureliustól, és hogyan használd őket a legnehezebb napokon.
-- [A fájdalmat érdemes megélni](https://nuforged.com/blog/hogyan-dolgozzam-fel-a-szakitast/): Miért nem működik, ha elfojtod, és hogyan menj végig rajta úgy, hogy közben ne ess szét.
-- [A sztoicizmus alapjai](https://nuforged.com/blog/a-sztoicizmus-alapjai/): Egy kétezer éves filozófia, amely ma is működik: négy erény és három napi gyakorlat kezdőknek.
-- [A no contact-tal magadat véded, ne várd, hogy a másik visszatér](https://nuforged.com/blog/no-contact-szabaly/): A kapcsolatmegszakítás nem trükk, hogy visszaszerezd. Egy határ, amit magadért húzol meg.
+## Magyar oldalak
+- [Gyakorlati sztoicizmus a modern élethez](https://nuforged.com/hu/): Tanuld meg a sztoikus filozófiát a saját helyzeteiden alkalmazni: tisztább gondolkodás, higgadtabb döntések, erősebb belső alap.
+- [Mi a sztoicizmus, és mire jó ma?](https://nuforged.com/hu/sztoicizmus/): A sztoicizmus lényege közérthetően: mit tanítottak a sztoikusok, mi a négy erény, mit értenek félre, és hogyan kezdhetsz el gyakorolni.
+- [A négy sztoikus erény a mindennapokban](https://nuforged.com/hu/sztoicizmus/negy-ereny/): Bölcsesség, bátorság, igazságosság, mértékletesség: mit jelentettek a sztoikusoknak, és hogyan gyakorolhatod őket egy átlagos napon.
+- [A legfontosabb sztoikus filozófusok](https://nuforged.com/hu/sztoicizmus/filozofusok/): Zénóntól Marcus Aureliusig: a legfontosabb sztoikus gondolkodók, fő műveik, és hogy melyikükkel érdemes kezdeni az olvasást.
+- [Marcus Aurelius és az Elmélkedések](https://nuforged.com/hu/sztoicizmus/marcus-aurelius/): Ki volt Marcus Aurelius, miről szól az Elmélkedések, és mely gondolatai segítenek ma? Idézetek könyv és fejezet szerinti forrással.
+- [Epiktétosz és a Kézikönyvecske](https://nuforged.com/hu/sztoicizmus/epiktetosz/): Rabszolgából tanító: Epiktétosz élete, a Kézikönyvecske fő gondolatai érthetően, és idézetek pontos forrással a mindennapokra.
+- [Seneca gondolatai az időről, a haragról és a bajról](https://nuforged.com/hu/sztoicizmus/seneca/): Mit írt Seneca a haragról, az időről és a nehézségekről? A legfontosabb művei röviden, idézetek pontos forrással.
+- [Sztoikus gyakorlatok, amelyekkel ma elkezdheted](https://nuforged.com/hu/gyakorlat/): Hogyan legyél sztoikus a gyakorlatban? Rövid reggeli, napközbeni és esti gyakorlatok, példákkal és egy egyhetes kezdőtervvel.
+- [Mi múlik rajtad, és mi nem?](https://nuforged.com/hu/gyakorlat/kontroll-kettossege/): A legismertebb sztoikus gondolat érthetően, Epiktétosz alapján: hogyan válaszd szét, mi múlik rajtad, és mi nem. Gyakorlattal.
+- [Reggeli reflexió öt percben](https://nuforged.com/hu/gyakorlat/reggeli-reflexio/): Rövid reggeli gyakorlat Marcus Aurelius nyomán: gondold végig, mi vár rád, mi múlik rajtad, és hogyan akarsz ma viselkedni.
+- [Esti önvizsgálat: három kérdés a nap végén](https://nuforged.com/hu/gyakorlat/esti-onvizsgalat/): Hogyan zárd le a napot önvád nélkül? Seneca esti önvizsgálata három kérdéssel, példával és letölthető naplólappal.
+- [Önfegyelem: hogyan fejleszd kis lépésekben?](https://nuforged.com/hu/gyakorlat/onfegyelem/): Az önfegyelem nem önsanyargatás. Sztoikus alapok és kis lépések, amelyekkel egy fárasztó hét után sem adod fel, letölthető tervvel.
+- [Hogyan fejleszd az érzelmi ellenálló képességedet?](https://nuforged.com/hu/gyakorlat/erzelmi-ellenallokepesseg/): Mi a reziliencia, és hogyan fejleszthető? Sztoikus gyakorlatok nehéz időkre, és annak jelei, mikor érdemes szakemberhez fordulni.
+- [Sztoikus tudástár](https://nuforged.com/hu/tudastar/): Minden, ami segít elindulni a sztoicizmussal: érthető cikkek, letölthető gyakorlatok, könyvajánló és forrással ellátott idézetek.
+- [Sztoikus idézetek, amelyeknek tudjuk a forrását](https://nuforged.com/hu/tudastar/sztoikus-idezetek/): Seneca, Epiktétosz és Marcus Aurelius gondolatai témák szerint, mindegyik ellenőrizhető forrással és egy rövid gyakorlati tanáccsal.
+- [Sztoikus könyvek magyarul, ajánlott sorrendben](https://nuforged.com/hu/tudastar/sztoikus-konyvek/): Melyik sztoikus könyvet olvasd először? Eredeti művek és mai bevezetők magyarul, kinek ajánljuk, és milyen sorrendben érdemes.
+- [Cikkek mindennapi helyzetekre](https://nuforged.com/hu/cikkek/): Gyakorlati írások túlgondolásról, haragról, döntésekről, elengedésről és újrakezdésről, a sztoikus filozófia szemével.
+- [Túlgondolás kezelése sztoikus módszerrel](https://nuforged.com/hu/cikkek/tulgondolas-kezelese/): Miért pörögnek a gondolataid, és mit tehetsz? Négy lépés, amellyel szétválasztod a tényt, az ítéletet és azt, ami rajtad múlik.
+- [Hogyan kezeljem a dühömet?](https://nuforged.com/hu/cikkek/hogyan-kezeljem-a-duhomet/): Seneca könyvet írt a haragról. Mit tegyél, mielőtt kimondanád, amit megbánsz, és hogyan előzd meg a következő kitörést?
+- [Nehéz emberek kezelése sztoikus nyugalommal](https://nuforged.com/hu/cikkek/nehez-emberek-kezelese/): Kritizáló főnök, passzív-agresszív kolléga: hogyan maradj higgadt, húzz határt, és miért nem jelenti ez azt, hogy mindent eltűrsz.
+- [Hogyan engedjem el a múltat?](https://nuforged.com/hu/cikkek/hogyan-engedjem-el-a-multat/): Az elengedés nem felejtés. Hogyan fogadd el, ami megtörtént, és hogyan fordítsd a figyelmed arra, ami ma rajtad múlik? Gyakorlattal.
+- [Önismereti napló írása: kérdések és sablon](https://nuforged.com/hu/cikkek/onismereti-naplo-irasa/): Hogyan kezdd el, és mit írj bele? Reggeli és esti kérdések sztoikus alapon, hétnapos minta és ingyenes, nyomtatható sablon.
+- [A sztoikus nyugalom nem érzéketlenség](https://nuforged.com/hu/cikkek/sztoicizmus-es-erzelmek/): A sztoikus nem fojtja el az érzelmeit. Mit tanítottak valójában a szenvedélyekről, és hogyan teremts belső nyugalmat hidegség nélkül?
+- [Passzívvá tesz a sztoicizmus?](https://nuforged.com/hu/cikkek/sztoicizmus-es-passzivitas/): Káros filozófia vagy félreértés? Megnézzük a sztoicizmus leggyakoribb kritikáit: mikor jogosak, és mit mond a bátorság erénye.
+- [Stresszkezelési technikák sztoikus alapokon](https://nuforged.com/hu/cikkek/stresszkezelesi-technikak/): Hogyan kezeld a munkahelyi stresszt? Rövid sztoikus gyakorlatok megbeszélés elé, nehéz levél után és a nap lezárásához.
+- [Hogyan kezeljem a kudarcot?](https://nuforged.com/hu/cikkek/kudarc-kezelese/): Mit kezdj egy kudarccal? Sztoikus lépések ahhoz, hogy szétválaszd az eredményt és az igyekezetet, és továbblépj önostorozás nélkül.
+- [Hogyan hozzak jobb döntéseket?](https://nuforged.com/hu/cikkek/hogyan-hozzak-jobb-donteseket/): Négy kérdés nehéz döntések elé a négy sztoikus erény alapján, kidolgozott példával és kitölthető döntési lappal.
+- [Mit jelent az amor fati?](https://nuforged.com/hu/cikkek/amor-fati-jelentese/): Az amor fati Nietzsche kifejezése, mégis a sztoikusokhoz kötik. Mit jelent, miben hasonlít a sztoikus elfogadásra, és miben nem?
+- [Mit jelent a memento mori?](https://nuforged.com/hu/cikkek/memento-mori-jelentese/): Emlékezz a halálra: miért gondoltak rá a sztoikusok, mit ad ez egy hétköznapon, és mikor nem érdemes ezt gyakorolni?
+- [Sztoikus programok vezetéssel](https://nuforged.com/hu/programok/): Válassz a vezetett sztoikus csoport, az egyéni beszélgetés és a Reset Program között. Árak, menetrend és hogy melyik kinek való.
+- [Vezetett sztoikus gyakorlás kis csoportban](https://nuforged.com/hu/programok/vezetett-csoport/): Néhány hetes vezetett online csoport: heti alkalom, gyakorlatok a saját helyzeteiden és visszajelzés. Menetrend, ár, jelentkezés.
+- [Egyéni kísérés sztoikus alapokon](https://nuforged.com/hu/programok/egyeni/): Egyéni online beszélgetés egy konkrét helyzetről: döntés, konfliktus, újrakezdés. Ingyenes ismerkedés, átlátható ár, világos határok.
+- [Reset Program: négy hét az újrakezdéshez](https://nuforged.com/hu/programok/reset-program/): Négyhetes egyéni program szakítás vagy válás után: elfogadás, újraépítés, nézőpont és irány. Heti beszélgetés és írásos terv.
+- [Buza Tamás, alapító](https://nuforged.com/hu/rolunk/): Buza Tamás maga is gyakorolja a sztoikus filozófiát, és másoknak segít alkalmazni. A NuForged története, elvei és határai.
+- [A sztoikus levél](https://nuforged.com/hu/hirlevel/): Heti egy sztoikus gondolat, egy gyakorlat és egy kérdés. Feliratkozáskor megkapod az ingyenes, hétnapos bevezetőt.
+- [Kapcsolat](https://nuforged.com/hu/kapcsolat/): Kérdésed van egy programról? Írj, vagy foglalj ingyenes ismerkedő beszélgetést. Online, magyarul és angolul.
+- [Adatkezelési tájékoztató](https://nuforged.com/hu/adatkezelesi-tajekoztato/): Hogyan kezeli a NuForged a személyes adataidat, és milyen jogaid vannak.
+- [Impresszum](https://nuforged.com/hu/impresszum/): A NuForged üzemeltetőjének és tárhelyszolgáltatójának adatai.
+- [Süti tájékoztató](https://nuforged.com/hu/suti-tajekoztato/): Milyen sütiket használ a NuForged, és hogyan módosíthatod a beállításaidat.
+- [A fájdalmat érdemes megélni](https://nuforged.com/hu/cikkek/hogyan-dolgozzam-fel-a-szakitast/): Miért nem működik, ha elfojtod a szakítás fájdalmát, és hogyan menj végig rajta úgy, hogy közben ne ess szét. Gyakorlati lépésekkel.
+- [A no contact-tal magadat véded, ne várd, hogy a másik visszatér](https://nuforged.com/hu/cikkek/no-contact-szabaly/): A no contact nem trükk, hogy visszaszerezd az exed, hanem egy határ, amit magadért húzol meg. Miért nehéz, és hogyan tartsd be.
+- [Szakítás feldolgozása: mennyi idő, és mitől függ?](https://nuforged.com/hu/cikkek/szakitas-feldolgozasa-mennyi-ido/): Mennyi idő feldolgozni egy szakítást? Hét tényező, amitől függ, jelek, hogy haladsz, és mikor érdemes szakemberhez fordulni.
+- [Szakítás után mikor lesz jobb? Idővonal hétről hétre](https://nuforged.com/hu/cikkek/szakitas-utan-mikor-lesz-jobb/): Mikor lesz jobb szakítás után? Az első héttől a harmadik hónapig: mire számíts, mi lassít, mi gyorsít, és mikor kérj segítséget.
+- [Szakítás után nem tudok aludni: esti rutin a rágódás ellen](https://nuforged.com/hu/cikkek/szakitas-utan-nem-tudok-aludni/): Szakítás után nem tudsz aludni, éjjel jön a rágódás? Miért pont este, és egy 7 lépéses esti rutin, ami segít visszatalálni az alváshoz.
+- [Szakítás után van még esély? Mikor érdemes, mikor nem](https://nuforged.com/hu/cikkek/szakitas-utan-van-meg-esely/): Van még esély szakítás után? Őszinte szempontok: mikor lehet értelme újrapróbálni, mikor nem, és mit tegyél addig is.
+- [Sztoikus idézetek a szakítás utáni napokra](https://nuforged.com/hu/cikkek/sztoikus-idezetek-szakitas-utan/): Tíz sztoikus idézet Senecától, Epiktétosztól és Marcus Aureliustól forrással, és hogyan használd őket a szakítás utáni napokon.
+- [Ünnepek szakítás után: hogyan éld túl a karácsonyt](https://nuforged.com/hu/cikkek/unnepek-szakitas-utan/): Első karácsony szakítás vagy válás után? Konkrét terv a legnehezebb napokra: program, no contact, alkohol, gyerekek, és mit tegyél, ha nagyon nehéz.
+- [Válás után férfiként: hogyan kezdd újra](https://nuforged.com/hu/cikkek/valas-utan-ferfikent/): Válás után férfiként: stabilitás, jogi ügyek, apaság, barátságok és újrakezdés. Gyakorlati lépések az első hónapokra.
+- [Új év szakítás után: célok, amelyek tényleg megmaradnak](https://nuforged.com/hu/cikkek/uj-ev-szakitas-utan/): Újrakezdés szakítás után az új évben: hogyan tűzz ki kevesebb, kisebb, de tartós célt, ami februárban is él. Sablonnal.
+- [Önbizalom szakítás után: hogyan építsd újra férfiként](https://nuforged.com/hu/cikkek/onbizalom-szakitas-utan/): Szakítás után úgy érzed, nem voltál elég? Miért sérül az önbizalom, és 6 gyakorlati lépés, amivel férfiként újraépítheted.
 
 ## English pages
-- [Home](https://nuforged.com/en/) · [Reset Program](https://nuforged.com/en/reset-program/) · [Services](https://nuforged.com/en/services/) · [About](https://nuforged.com/en/about/) · [Men’s club](https://nuforged.com/en/mens-club/) · [Stoicism](https://nuforged.com/en/stoicism/) · [Blog](https://nuforged.com/en/blog/) · [Contact](https://nuforged.com/en/contact/)
-- [Can’t sleep after a breakup? An evening routine against rumination](https://nuforged.com/en/blog/cant-sleep-after-a-breakup/): Insomnia is one of the most draining parts of a breakup. What happens in your head at night, and a simple evening routine that helps.
-- [The holidays after a breakup: how to get through Christmas](https://nuforged.com/en/blog/holidays-after-a-breakup/): The first Christmas after a breakup or divorce is one of the hardest stretches. A concrete plan for the week from 24 December to 1 January.
-- [When does it get better after a breakup? A week-by-week timeline](https://nuforged.com/en/blog/when-does-it-get-better-after-a-breakup/): There’s no magic date, but there are recognisable stages. What to expect from day one to month three, and what to do along the way.
-- [How long does it take to get over a breakup, and what does it depend on?](https://nuforged.com/en/blog/how-long-to-get-over-a-breakup/): Why it takes weeks for some and months for others, and what actually shortens it. Seven factors you can influence.
-- [Starting over as a man after divorce](https://nuforged.com/en/blog/starting-over-after-divorce/): Divorce isn’t just the end of a relationship, it’s a whole life rearranged. Practical steps for the first months, with or without kids.
-- [Is there still a chance after a breakup? When it’s worth it, and when it isn’t](https://nuforged.com/en/blog/is-there-still-a-chance-after-a-breakup/): Honest questions to decide whether trying again makes sense, or whether it’s loneliness and habit talking.
-- [Stoic quotes for the days after a breakup](https://nuforged.com/en/blog/stoic-quotes-after-a-breakup/): Ten thoughts from Seneca, Epictetus and Marcus Aurelius, and how to use them on the hardest days.
-- [Pain is worth living through](https://nuforged.com/en/blog/how-to-get-over-a-breakup/): Why pushing it down doesn’t work, and how to go through it without falling apart.
-- [The basics of Stoicism](https://nuforged.com/en/blog/stoicism-basics/): A two-thousand-year-old philosophy that still works: four virtues and three daily practices for beginners.
-- [No contact protects you. Don’t wait for them to come back](https://nuforged.com/en/blog/no-contact-rule/): No contact isn’t a trick to win her back. It’s a boundary you set for yourself.
-
-## Optional
-- [Impresszum](https://nuforged.com/impresszum/) · [Adatkezelési tájékoztató](https://nuforged.com/adatkezelesi-tajekoztato/)
+- [Practical Stoicism for modern life](https://nuforged.com/en/): Use Stoic philosophy in real situations: clearer thinking, calmer decisions, steadier character. Start with a free 7-day introduction.
+- [What is Stoicism?](https://nuforged.com/en/stoicism/): What the Stoics taught, the four virtues, common misunderstandings and a simple way to begin practising today.
+- [The four Stoic virtues in daily life](https://nuforged.com/en/stoicism/four-virtues/): Wisdom, courage, justice and temperance: what each meant to the Stoics and one exercise for each.
+- [How to practise Stoicism every day](https://nuforged.com/en/practice/): Morning, midday and evening Stoic exercises with examples and a one-week starter plan.
+- [What is up to you, and what is not](https://nuforged.com/en/practice/dichotomy-of-control/): Epictetus on what is and is not up to us, with work and family examples, limits of the idea and a five-minute exercise.
+- [A five-minute Stoic morning](https://nuforged.com/en/practice/morning-reflection/): A short morning reflection inspired by Marcus Aurelius: prepare for the day and choose how you want to act.
+- [Three questions for the end of the day](https://nuforged.com/en/practice/evening-reflection/): How to review your day without self-blame: three questions based on Seneca, an example and a printable page.
+- [Stoicism does not mean feeling nothing](https://nuforged.com/en/articles/stoicism-and-emotions/): Do Stoics suppress their feelings? What the sources say about passions, first reactions and good feelings.
+- [Seneca on dealing with anger](https://nuforged.com/en/articles/stoic-anger/): Seneca wrote a book on anger. Here is what to do in the first moment, how to prevent the next one, and when to get help.
+- [A Stoic way out of overthinking](https://nuforged.com/en/articles/overthinking/): Separate fact from judgment, find what is up to you and take one next step. With reflection questions.
+- [Stoic books, in a sensible order](https://nuforged.com/en/resources/stoic-books/): Where to begin with Epictetus, Seneca, Marcus Aurelius and modern guides, and who each book suits.
+- [Stoic quotes you can check](https://nuforged.com/en/resources/stoic-quotes/): Quotes from Seneca, Epictetus and Marcus Aurelius with exact references, plus popular lines they never wrote.
+- [Guided Stoic practice](https://nuforged.com/en/programs/): One-to-one conversations and small guided groups based on Stoic philosophy. Prices, format and who it suits.
+- [Tamás Buza, Founder](https://nuforged.com/en/about/): Tamás Buza practises Stoic philosophy himself and helps others apply it. The story, principles and limits.
+- [The Stoic Letter](https://nuforged.com/en/newsletter/): One Stoic idea, one exercise and one question each week, plus a free 7-day introduction when you subscribe.
+- [Contact](https://nuforged.com/en/contact/): Questions about a program? Send a message or book a free introductory call.
+- [Articles](https://nuforged.com/en/articles/): Short, sourced articles on anger, overthinking, emotions and starting over, each with something you can try the same day.
+- [Privacy policy](https://nuforged.com/en/privacy-policy/): What personal data NuForged collects, why, how long it is kept, and how to have it deleted.
+- [Cookie policy](https://nuforged.com/en/cookie-policy/): NuForged sets no analytics or advertising cookies. What the site stores on your device, and for how long.
+- [Legal notice](https://nuforged.com/en/legal-notice/): Who runs NuForged, how to get in touch, and the terms for reusing texts and images.
+- [Pain is worth living through](https://nuforged.com/en/articles/how-to-get-over-a-breakup/): Why burying the pain of a breakup doesn’t work, and how to go through it without falling apart. Practical steps for men.
+- [No contact protects you. Don’t wait for them to come back](https://nuforged.com/en/articles/no-contact-rule/): No contact is not a trick to win your ex back. It’s a boundary you set for yourself. Why it’s hard and how to keep it.
+- [How long does it take to get over a breakup, and what does it depend on?](https://nuforged.com/en/articles/how-long-to-get-over-a-breakup/): How long it takes to get over a breakup, the seven factors it depends on, and signs you are moving forward.
+- [When does it get better after a breakup? A week-by-week timeline](https://nuforged.com/en/articles/when-does-it-get-better-after-a-breakup/): When does it get better after a breakup? From week one to month three: what to expect, what slows it, what speeds it up.
+- [Can’t sleep after a breakup? An evening routine against rumination](https://nuforged.com/en/articles/cant-sleep-after-a-breakup/): Can’t sleep after a breakup because of night-time rumination? Why it hits at night, and a 7-step evening routine that helps.
+- [Is there still a chance after a breakup? When it’s worth it, and when it isn’t](https://nuforged.com/en/articles/is-there-still-a-chance-after-a-breakup/): Is there still a chance after a breakup? Honest criteria for when trying again makes sense, when it doesn’t, and what to do meanwhile.
+- [Stoic quotes for the days after a breakup](https://nuforged.com/en/articles/stoic-quotes-after-a-breakup/): Ten Stoic quotes from Seneca, Epictetus and Marcus Aurelius with sources, and how to use them in the days after a breakup.
+- [The holidays after a breakup: how to get through Christmas](https://nuforged.com/en/articles/holidays-after-a-breakup/): First Christmas after a breakup or divorce? A concrete plan for the hardest days: plans, no contact, alcohol, kids, and what to do if it gets too much.
+- [Starting over as a man after divorce](https://nuforged.com/en/articles/starting-over-after-divorce/): Starting over after divorce as a man: stability, legal matters, fatherhood, friendships. Practical steps for the first months.
+- [A new year after a breakup: goals that actually last](https://nuforged.com/en/articles/new-year-after-a-breakup/): Starting over in the new year after a breakup: fewer, smaller, lasting goals that are still alive in February. With a template.
+- [Rebuilding your confidence after a breakup, as a man](https://nuforged.com/en/articles/rebuilding-confidence-after-a-breakup/): Feel you weren’t enough after a breakup? Why confidence breaks, and 6 practical steps to rebuild it as a man.
