@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="hu"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://api.web3forms.com https://assets.mailerlite.com; form-action 'self' https://api.web3forms.com https://assets.mailerlite.com; base-uri 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Adatkezelési tájékoztató</title>
 <meta name="description" content="Hogyan kezeli a NuForged a személyes adataidat, és milyen jogaid vannak.">
@@ -26,7 +26,7 @@
 <div class="tbl" tabindex="0" role="region" aria-label="Kezelt adatok"><table>
 <thead><tr><th>Mire?</th><th>Adatok</th><th>Jogalap</th><th>Meddig?</th></tr></thead>
 <tbody>
-<tr><th>Hírlevél és hétnapos bevezető</th><td>e-mail-cím, keresztnév (nem kötelező)</td><td>hozzájárulás, GDPR 6. cikk (1) a)</td><td>leiratkozásig</td></tr>
+<tr><th>Hírlevél és hétnapos bevezető</th><td>e-mail-cím, a feliratkozás és a megerősítés ideje, IP-cím, a levelek megnyitása és a bennük lévő linkekre kattintás</td><td>hozzájárulás, GDPR 6. cikk (1) a)</td><td>leiratkozásig</td></tr>
 <tr><th>Várólista</th><td>név, e-mail-cím, amit az űrlapon megírsz</td><td>hozzájárulás, 6. cikk (1) a)</td><td>a csoport indulásáig, legfeljebb 1 évig, vagy amíg nem kéred a törlést</td></tr>
 <tr><th>Kapcsolatfelvétel</th><td>név, e-mail-cím, üzenet</td><td>hozzájárulás, 6. cikk (1) a)</td><td>az ügy lezárása után 1 évig</td></tr>
 <tr><th>Időpontfoglalás</th><td>név, e-mail-cím, időpont, üzenet</td><td>szerződés előkészítése és teljesítése, 6. cikk (1) b)</td><td>az utolsó alkalom után 1 évig</td></tr>
@@ -34,13 +34,15 @@
 <tr><th>Számlázás, ha fizetős programra jelentkezel</th><td>név, cím, a szolgáltatás és a díj</td><td>jogi kötelezettség, 6. cikk (1) c)</td><td>a számviteli törvényben előírt 8 évig</td></tr>
 </tbody></table></div>
 <p>Az oldalon jelenleg nincs online fizetés, látogatottságmérés és hirdetési követés. A gyakorlatok, amelyeket az oldalon kipróbálsz, csak a saját böngésződben futnak, a beírt vagy elrendezett dolgaidat nem kapjuk meg.</p>
+<p>A hírlevélnél látjuk, hogy megnyitottad-e a levelet, és melyik linkre kattintottál benne. Ezt arra használjuk, hogy lássuk, melyik levél hasznos.</p>
 
 <h2 id="kik-fernek-hozza-az-adatokhoz">Kik férnek hozzá az adatokhoz?</h2>
 <div class="tbl" tabindex="0" role="region" aria-label="Adatfeldolgozók"><table>
 <thead><tr><th>Szolgáltató</th><th>Feladat</th></tr></thead>
 <tbody>
 <tr><td>GitHub, Inc., USA</td><td>Tárhely. A szerver biztonsági okból naplózhatja a látogatók IP-címét.</td></tr>
-<tr><td>Web3Forms</td><td>Az űrlapokon beírt adatok továbbítása nekem e-mailben.</td></tr>
+<tr><td>MailerLite Limited, 88 Harcourt Street, Dublin 2, D02 DK18, Írország</td><td>A magyar hírlevél és a hétnapos bevezető kiküldése, a feliratkozók listája. Az adatokat az Európai Unióban tárolja.</td></tr>
+<tr><td>Web3Forms</td><td>A várólista, a kapcsolatfelvétel és az angol hírlevél űrlapján beírt adatok továbbítása nekem e-mailben.</td></tr>
 <tr><td>Cal.com, Inc., USA</td><td>Időpontfoglalás és visszaigazoló e-mailek.</td></tr>
 <tr><td>Google Ireland Ltd.</td><td>Levelezés (Google Workspace) és videóhívás (Google Meet) az online beszélgetésekhez.</td></tr>
 </tbody></table></div>
