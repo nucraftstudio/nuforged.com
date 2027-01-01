@@ -1,0 +1,1 @@
+import{a as t,b as r,f as a,k as i}from"./c-5SVXVS2K.js";var s=new Set;r(".day").forEach((e,d)=>e.onclick=()=>{e.setAttribute("aria-pressed",e.getAttribute("aria-pressed")!="true"),s.add(d),s.size>=3&&i("hetnap",a(t("#days")).done)});
